@@ -349,6 +349,9 @@ class FormFrontend {
             return [];
         }
 
+        $currentLanguage = (new LanguageHelper())->get_current_language();
+        $translationsMap = $index_builder->get_translations_map($indexStatus);
+
         $form_db = new FormDB();
 
         foreach ($targeting_results as $type => $formIds) {
@@ -358,10 +361,20 @@ class FormFrontend {
 
             if ($singleForm) {
                 if ($type === 'shortcode' && $target_form_id > 0) {
-                    if (!in_array($target_form_id, $formIds)) {
-                        continue;
+                    $resolvedId = $target_form_id;
+                    if (!empty($translationsMap[$target_form_id][$currentLanguage])) {
+                        $resolvedId = (int) $translationsMap[$target_form_id][$currentLanguage];
                     }
-                    $formIds = [$target_form_id];
+
+                    if (!in_array($resolvedId, $formIds, true)) {
+                        if ($resolvedId !== $target_form_id && in_array($target_form_id, $formIds, true)) {
+                            $resolvedId = $target_form_id;
+                        } else {
+                            continue;
+                        }
+                    }
+
+                    $formIds = [$resolvedId];
                 } else {
                     $formIds = [$formIds[0]];
                 }

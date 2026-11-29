@@ -36,6 +36,7 @@ class FormListTable extends WP_List_Table
 			'cb'        => '<input type="checkbox" />',
 			'id'        => esc_html__('admin.form_list.id', 'outerwhisper'),
 			'name'      => esc_html__('admin.form_list.name', 'outerwhisper'),
+			'language'  => esc_html__('admin.builder.general.form_language.label', 'outerwhisper'),
 			'status'    => esc_html__('admin.form_list.status', 'outerwhisper'),
 			'shortcode' => esc_html__('admin.form_list.shortcode', 'outerwhisper'),
 			'updated'   => esc_html__('admin.form_list.updated', 'outerwhisper'),
@@ -47,16 +48,28 @@ class FormListTable extends WP_List_Table
 		return [
 			'id'      => ['id', false],
 			'name'    => ['name', false],
+			'language' => ['language', false],
 			'status'  => ['status', false],
 			'updated' => ['updated', true],
 		];
 	}
 
+	/**
+	 * @param \OuterWhisper\Database\Entity\Form $item
+	 * @param string                     $column_name
+	 *
+	 * @return string
+	 */
 	public function column_default($item, $column_name)
 	{
 		switch ($column_name) {
 			case 'name':
 				return esc_html($item->getName());
+			case 'language':
+				$decodedData = $item->getDecodedPreviewData();
+				$formLanguage = $decodedData['settings']['main']['language'] ?? 'all';
+
+				return esc_html(strtoupper($formLanguage));
 			case 'status':
 				$status = $item->getStatus();
 				$label = esc_html__('admin.form_list.status.paused', 'outerwhisper');

@@ -270,51 +270,6 @@ final class FeedbackScoreHelper
 	}
 
 	/**
-	 * Extract all fields with non-empty values from
-	 * Step 1 and all Step 2 groups.
-	 *
-	 * @param array $feedback Stored feedback data.
-	 * @return array
-	 */
-	public function get_fields(array $feedback): array
-	{
-		$fields = [];
-		$groups = [];
-
-		if (
-			isset($steps['step1']) &&
-			is_array($steps['step1'])
-		) {
-			$groups[] = $steps['step1'];
-		}
-
-		if (
-			isset($steps['step2']) &&
-			is_array($steps['step2'])
-		) {
-			foreach ($steps['step2'] as $group) {
-				if (is_array($group)) {
-					$groups[] = $group;
-				}
-			}
-		}
-
-		foreach ($groups as $group) {
-			foreach ($group as $field) {
-				if (
-					is_array($field) &&
-					array_key_exists('value', $field) &&
-					$this->has_value($field['value'])
-				) {
-					$fields[] = $field;
-				}
-			}
-		}
-
-		return $fields;
-	}
-
-	/**
 	 * Check whether a value is non-empty.
 	 *
 	 * Numeric zero and "0" are valid.

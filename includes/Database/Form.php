@@ -3,14 +3,23 @@
 namespace OuterWhisper\Database;
 
 use OuterWhisper\Helper\FormHelper;
+use OuterWhisper\Helper\StatisticService;
 
 class Form extends Database {
+
+	public const CACHE_GROUP = 'outerwhisper_form_db';
+
     private static $cache = [];
 
     public function __construct() {
         parent::__construct();
         $this->table_name = $this->wpdb->prefix . 'outerwhisper_form_data';
     }
+
+	public static function clear_cache(): void {
+		StatisticService::clear_cache_group(self::CACHE_GROUP);
+		self::$cache = [];
+	}
 
     public function create_table() {
         $charset_collate = $this->wpdb->get_charset_collate();
@@ -37,6 +46,12 @@ class Form extends Database {
     }
 
 	public function get_forms($args = []) {
+		$cache_key = 'ow_forms_' . md5(wp_json_encode($args));
+		$cached = wp_cache_get($cache_key, self::CACHE_GROUP);
+		if (false !== $cached && is_array($cached)) {
+			return $cached;
+		}
+
 		$wpdb = $this->wpdb;
 
 		$allowed_orderby = [
@@ -96,6 +111,8 @@ class Form extends Database {
 			$forms[] = new \OuterWhisper\Database\Entity\Form($row);
 		}
 
+		wp_cache_set($cache_key, $forms, self::CACHE_GROUP, 300);
+
 		return $forms;
 	}
 
@@ -152,11 +169,11 @@ class Form extends Database {
         if (is_array($decoded_data)) {
             $form_helper = new FormHelper();
             $decoded_data = $form_helper->clean_form_data_for_storage($decoded_data);
-        }
 
-        if (is_array($decoded_data) && !empty($decoded_data['settings']['main']['title'])) {
-            $name = sanitize_text_field($decoded_data['settings']['main']['title']);
-        }
+			if (!empty($decoded_data['settings']['main']['title'])) {
+				$name = sanitize_text_field($decoded_data['settings']['main']['title']);
+			}
+		}
 
         if ($id !== 0 && is_array($decoded_data)) {
             $decoded_data['id'] = $id;
@@ -211,6 +228,8 @@ class Form extends Database {
                 );
             }
 
+            self::clear_cache();
+
             return $new_id;
         }
 
@@ -222,8 +241,8 @@ class Form extends Database {
             ['%d']
         );
 
-        if ($success !== false && isset(self::$cache[$id])) {
-            unset(self::$cache[$id]);
+        if ($success !== false) {
+            self::clear_cache();
         }
 
         return $success;
@@ -243,9 +262,7 @@ class Form extends Database {
 
         // update status also in json status
         if ($success !== false) {
-            if (isset(self::$cache[$id])) {
-                unset(self::$cache[$id]);
-            }
+            self::clear_cache();
             $this->update_form_json_status($id, $status);
         }
 
@@ -306,8 +323,8 @@ class Form extends Database {
         // Formular löschen
         $success = $this->wpdb->delete($this->table_name, ['outerwhisper_fd_id' => $id], ['%d']);
 
-        if ($success !== false && isset(self::$cache[$id])) {
-            unset(self::$cache[$id]);
+        if ($success !== false) {
+            self::clear_cache();
         }
         
         return $success !== false;

@@ -36,6 +36,12 @@ class IndexBuilder {
         return $results;
     }
 
+    public function get_translations_map(string $status = self::STATUS_LIVE): array {
+        $index = get_option(self::OPTION_KEY_PREFIX . $status, []);
+
+        return $index['translations_map'] ?? [];
+    }
+
     /**
      * Hilfsmethode zur Auflösung der IDs für einen spezifischen Typ aus dem Index.
      *
@@ -188,9 +194,10 @@ class IndexBuilder {
     private function generate_index(string $status): void {
         $forms = $this->get_relevant_forms();
         $index = [
-            'shortcode'  => $this->get_empty_structure(),
-            'in-content' => $this->get_empty_structure(),
-            'overlay'    => $this->get_empty_structure(),
+            'shortcode'        => $this->get_empty_structure(),
+            'in-content'       => $this->get_empty_structure(),
+            'overlay'          => $this->get_empty_structure(),
+            'translations_map' => [],
         ];
 
         foreach ($forms as $form) {
@@ -200,14 +207,35 @@ class IndexBuilder {
 			}
 
             $formData = json_decode($raw_data, true);
-            
-            if (!$formData || !isset($formData['targeting'])) {
+            if (!$formData) {
+                continue;
+            }
+
+            $formId = (int) $form->getId();
+
+            $translations = $formData['settings']['main']['translations'] ?? [];
+            if (!empty($translations) && is_array($translations)) {
+                if (!isset($index['translations_map'][$formId])) {
+                    $index['translations_map'][$formId] = [];
+                }
+                foreach ($translations as $lang => $mappedId) {
+                    $mappedIdInt = (int) $mappedId;
+                    if ($mappedIdInt > 0) {
+                        $index['translations_map'][$formId][$lang] = $mappedIdInt;
+                    }
+                }
+            }
+
+            if (!isset($formData['targeting'])) {
                 continue;
             }
 
             foreach ($index as $targetingType => $data) {
+                if ($targetingType === 'translations_map') {
+                    continue;
+                }
                 if ($this->is_targeting_type_active($formData, $targetingType)) {
-                    $index[$targetingType] = $this->add_form_to_index($data, (int)$form->getId(), $formData['targeting'][$targetingType] ?? []);
+                    $index[$targetingType] = $this->add_form_to_index($data, $formId, $formData['targeting'][$targetingType] ?? []);
                 }
             }
         }

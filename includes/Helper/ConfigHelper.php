@@ -178,6 +178,8 @@ class ConfigHelper {
             'settings' => [
 				'main' => [
 					'title'         => esc_html__('admin.db.default_form_name', 'outerwhisper'),
+					'language'      => 'all',
+					'translations'  => [],
 		            'customClasses' => '',
 		            'honeypot'      => true,
 				],

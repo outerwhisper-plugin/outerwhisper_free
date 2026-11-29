@@ -3,6 +3,7 @@ import { __ } from '../components/outerwhisper-i18n.js';
 import { config as globalConfig } from '../components/outerwhisper-form-config.js';
 import { fields } from '../components/outerwhisper-form-fields.js';
 import { FormBuilderTemplates } from '../components/outerwhisper-form-builder-template.js';
+import { initFormBuilderGeneral } from '../components/outerwhisper-form-builder-general.js';
 import { OuterWhisperConditionBuilder } from '../components/outerwhisper-form-builder-condition-builder.js';
 import { FormValidator } from '../components/outerwhisper-form-builder-form-validator.js';
 import { initFormBuilderTemplateDisplay } from '../components/outerwhisper-form-builder-template-display.js';
@@ -599,9 +600,17 @@ const OUTERWHISPERFormBuilder = (function() {
             if (!data.settings) data.settings = {};
             if (!data.settings.main) {
                 data.settings.main = {
+                    language: 'all',
+                    translations: {},
                     customClasses: '',
                     honeypot: true
                 };
+            }
+            if (data.settings.main.language === undefined) {
+                data.settings.main.language = 'all';
+            }
+            if (data.settings.main.language === 'all' || !data.settings.main.translations || typeof data.settings.main.translations !== 'object' || Array.isArray(data.settings.main.translations)) {
+                data.settings.main.translations = {};
             }
             if (!data.settings.styles) {
                 data.settings.styles = {
@@ -1899,8 +1908,9 @@ const OUTERWHISPERFormBuilder = (function() {
             });
 
             if (viewName === "general") {
-                const formNameInp = document.getElementById("outerwhisper-setting-form-name");
-                if (formNameInp) formNameInp.value = state.settings.main.title;
+                if (window.outerwhisperGeneralController && typeof window.outerwhisperGeneralController.syncUI === 'function') {
+                    window.outerwhisperGeneralController.syncUI();
+                }
             } else if (viewName === "display") {
                 if (window.outerwhisperTemplateDisplayController && typeof window.outerwhisperTemplateDisplayController.syncUI === 'function') {
                     window.outerwhisperTemplateDisplayController.syncUI();
@@ -1963,22 +1973,6 @@ const OUTERWHISPERFormBuilder = (function() {
                     api.saveStateToLocalStorage();
                 });
             }
-
-            document.getElementById("outerwhisper-setting-form-name").addEventListener("input", (e) => {
-                state.settings.main.title = e.target.value;
-                if (elFormTitle) elFormTitle.value = e.target.value;
-                api.saveStateToLocalStorage();
-            });
-
-            document.getElementById("outerwhisper-setting-custom-classes").addEventListener("input", (e) => {
-                state.settings.main.customClasses = e.target.value;
-                api.saveStateToLocalStorage();
-            });
-
-            document.getElementById("outerwhisper-setting-honeypot").addEventListener("change", (e) => {
-                state.settings.main.honeypot = e.target.checked;
-                api.saveStateToLocalStorage();
-            });
 
             // Name Field Placeholder Handlers
             const phFields = ['first', 'middle', 'last'];
@@ -2608,8 +2602,9 @@ const OUTERWHISPERFormBuilder = (function() {
             document.getElementById("outerwhisper-notify-sender-name").value = state.notification.senderName || '';
             document.getElementById("outerwhisper-notify-sender-email").value = state.notification.senderEmail || '';
 
-            document.getElementById("outerwhisper-setting-custom-classes").value = state.settings.main.customClasses || '';
-            document.getElementById("outerwhisper-setting-honeypot").checked = state.settings.main.honeypot ?? true;
+            if (window.outerwhisperGeneralController && typeof window.outerwhisperGeneralController.syncUI === 'function') {
+                window.outerwhisperGeneralController.syncUI();
+            }
 
             // Ensure tracking settings exist on load
             if (!state.settings.tracking) {
@@ -2709,6 +2704,8 @@ const OUTERWHISPERFormBuilder = (function() {
         controller.initExportImportSystem();
         controller.initTemplatesModal();
         engine.initProUpgradeModal();
+
+        window.outerwhisperGeneralController = initFormBuilderGeneral({ state, engine, utils, api, controller, outerwhisperFormBuilder });
         window.outerwhisperTemplateDisplayController = initFormBuilderTemplateDisplay({ state, engine, utils, api, controller });
 
         const undoBtn = document.getElementById("outerwhisper-btn-undo");

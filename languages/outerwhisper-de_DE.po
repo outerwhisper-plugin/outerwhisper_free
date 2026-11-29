@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-09-15 11:57+0000\n"
-"PO-Revision-Date: 2026-11-19T09:30:46+00:00\n"
+"PO-Revision-Date: 2026-11-29T10:14:49+00:00\n"
 "Language: de_DE\n"
 "X-Generator: Poedit 3.9\n"
 "X-Domain: outerwhisper\n"
@@ -33,127 +33,128 @@ msgstr ""
 msgid "Kai Steudten"
 msgstr ""
 
-#: includes/Admin.php:58
 #: includes/Admin.php:59
+#: includes/Admin.php:60
 msgid "admin.menu.dashboard"
 msgstr "Dashboard"
 
-#: includes/Admin.php:67
 #: includes/Admin.php:68
+#: includes/Admin.php:69
 msgid "admin.menu.all_forms"
 msgstr "Alle Formulare"
 
-#: includes/Admin.php:76
 #: includes/Admin.php:77
+#: includes/Admin.php:78
 msgid "admin.menu.add_form"
 msgstr "Formular hinzufügen"
 
-#: includes/Admin.php:85
 #: includes/Admin.php:86
+#: includes/Admin.php:87
 msgid "admin.menu.feedback_list"
 msgstr "Feedback-Liste"
 
-#: includes/Admin.php:98
 #: includes/Admin.php:99
+#: includes/Admin.php:100
 msgid "admin.menu.export"
 msgstr "Export"
 
-#: includes/Admin.php:107
 #: includes/Admin.php:108
+#: includes/Admin.php:109
 msgid "admin.menu.about"
 msgstr "Über OuterWhisper"
 
-#: includes/Admin.php:227
-#: includes/Admin.php:293
-#: includes/Admin.php:321
-#: includes/Admin.php:347
-#: includes/Admin.php:365
-#: includes/Admin.php:404
+#: includes/Admin.php:228
+#: includes/Admin.php:294
+#: includes/Admin.php:322
+#: includes/Admin.php:348
+#: includes/Admin.php:366
+#: includes/Admin.php:400
+#: includes/Admin.php:439
 msgid "Permission denied"
 msgstr ""
 
-#: includes/Admin.php:240
-#: includes/Admin.php:300
-#: includes/Admin.php:328
+#: includes/Admin.php:241
+#: includes/Admin.php:301
+#: includes/Admin.php:329
 msgid "Missing data"
 msgstr ""
 
-#: includes/Admin.php:249
+#: includes/Admin.php:250
 msgid "Invalid data"
 msgstr ""
 
-#: includes/Admin.php:262
+#: includes/Admin.php:263
 msgid "Invalid form configuration. Please check your form settings."
 msgstr ""
 
-#: includes/Admin.php:269
-#: includes/Database/Form.php:144
+#: includes/Admin.php:270
+#: includes/Database/Form.php:161
 msgid "admin.db.default_new_form_name"
 msgstr "Neues Formular"
 
-#: includes/Admin.php:279
+#: includes/Admin.php:280
 msgid "Form data saved successfully"
 msgstr ""
 
-#: includes/Admin.php:285
+#: includes/Admin.php:286
 msgid "Failed to save form data"
 msgstr ""
 
-#: includes/Admin.php:311
+#: includes/Admin.php:312
 msgid "Status updated successfully"
 msgstr ""
 
-#: includes/Admin.php:313
+#: includes/Admin.php:314
 msgid "Failed to update status"
 msgstr ""
 
-#: includes/Admin.php:337
+#: includes/Admin.php:338
 msgid "Feedback status updated successfully"
 msgstr ""
 
-#: includes/Admin.php:339
+#: includes/Admin.php:340
 msgid "Failed to update feedback status"
 msgstr ""
 
-#: includes/Admin.php:409
+#: includes/Admin.php:444
 msgid "ID missing"
 msgstr ""
 
-#: includes/Admin.php:415
+#: includes/Admin.php:450
 msgid "Feedback not found"
 msgstr ""
 
-#: includes/Admin.php:455
+#: includes/Admin.php:490
 msgid "admin.notice.thank_you"
 msgstr "Vielen Dank, dass Du %s verwendest."
 
 #: includes/Aggregator/DashboardAggregator.php:216
-#: includes/Helper/FormHelper.php:256
+#: includes/Helper/FormHelper.php:265
 msgid "admin.form_type.shortcode.name"
 msgstr "Shortcode"
 
 #: includes/Aggregator/DashboardAggregator.php:224
-#: includes/Helper/FormHelper.php:257
+#: includes/Helper/FormHelper.php:266
 msgid "admin.form_type.pre-content.name"
 msgstr "Pre-Content"
 
 #: includes/Aggregator/DashboardAggregator.php:232
-#: includes/Helper/FormHelper.php:258
+#: includes/Helper/FormHelper.php:267
 msgid "admin.form_type.post-content.name"
 msgstr "Post-Content"
 
 #: includes/Aggregator/DashboardAggregator.php:240
-#: includes/Helper/FormHelper.php:253
+#: includes/Helper/FormHelper.php:262
 msgid "admin.form_type.modal.name"
 msgstr "Overlay"
 
 #: includes/Aggregator/DashboardAggregator.php:248
-#: includes/Helper/FormHelper.php:254
+#: includes/Helper/FormHelper.php:263
 msgid "admin.form_type.slide-in.name"
 msgstr "Slide-In"
 
 #: includes/Aggregator/DashboardAggregator.php:256
-#: includes/Helper/FormHelper.php:255
+#: includes/Helper/FormHelper.php:264
 msgid "admin.form_type.feedback-button.name"
 msgstr "Feedback-Button"
 
@@ -183,14 +184,14 @@ msgid_plural "admin.page.dashboard.distribution.answers"
 msgstr[0] "%s Antwort"
 msgstr[1] "%s Antworten"
 
-#: includes/Database/Form.php:18
+#: includes/Database/Form.php:27
 #: includes/FormFrontend.php:182
 #: includes/Helper/ConfigHelper.php:180
 msgid "admin.db.default_form_name"
 msgstr "Feedbackformular"
 
-#: includes/Database/Form.php:277
-#: includes/Database/Form.php:283
+#: includes/Database/Form.php:294
+#: includes/Database/Form.php:300
 msgid "admin.form.duplicate_suffix"
 msgstr "Kopie"
 
@@ -228,46 +229,46 @@ msgid "admin.env_check.php.update_link.txt"
 msgstr "Erfahre mehr über die Aktualisierung von PHP"
 
 #: includes/FormFrontend.php:215
-#: includes/Helper/ConfigHelper.php:251
-#: includes/Helper/ConfigHelper.php:287
-#: includes/Helper/ConfigHelper.php:321
+#: includes/Helper/ConfigHelper.php:253
+#: includes/Helper/ConfigHelper.php:289
+#: includes/Helper/ConfigHelper.php:323
 #: templates/frontend/outerwhisper-form-footer.php:39
-#: assets/js/dist/outerwhisper-form-builder.js:4413
-#: assets/js/dist/outerwhisper-form-builder.js:4430
-#: assets/js/dist/outerwhisper-form-frontend.js:2472
-#: assets/js/dist/outerwhisper-form-frontend.js:2545
+#: assets/js/dist/outerwhisper-form-builder.js:4836
+#: assets/js/dist/outerwhisper-form-builder.js:4853
+#: assets/js/dist/outerwhisper-form-frontend.js:2481
+#: assets/js/dist/outerwhisper-form-frontend.js:2554
 msgid "admin.frontend.default_footer_text"
 msgstr "Wir schätzen dein ehrliches Feedback!"
 
-#: includes/FormFrontend.php:630
+#: includes/FormFrontend.php:643
 msgid "admin.notification.feedback_saved"
 msgstr "Feedback gespeichert"
 
-#: includes/FormFrontend.php:632
+#: includes/FormFrontend.php:645
 msgid "admin.notification.database_error"
 msgstr "Datenbankfehler"
 
-#: includes/FormFrontend.php:651
+#: includes/FormFrontend.php:664
 msgid "admin.notification.subject"
 msgstr "Neuer Formulareintrag"
 
-#: includes/FormFrontend.php:665
+#: includes/FormFrontend.php:678
 msgid "admin.notification.email_body"
 msgstr "<p>Hier sind die übermittelten Formulardaten:</p><p>{feedback_values}</p><p>Gesendet am: {date} um {time}</p><p>Über die Seite: {page_url}</p>"
 
-#: includes/FormFrontend.php:696
+#: includes/FormFrontend.php:709
 msgid "admin.notification.rating_suffix.singular"
 msgstr " Stern"
 
-#: includes/FormFrontend.php:698
+#: includes/FormFrontend.php:711
 msgid "admin.notification.rating_suffix_plural"
 msgstr " Sterne"
 
-#: includes/FormFrontend.php:708
+#: includes/FormFrontend.php:721
 msgid "admin.notification.default_form_name"
 msgstr "Feedback-Formular"
 
-#: includes/FormFrontend.php:712
+#: includes/FormFrontend.php:725
 msgid "admin.notification.time_suffix"
 msgstr "Uhr"
 
@@ -326,12 +327,12 @@ msgstr "Radio-Button"
 
 #: includes/Helper/ConfigHelper.php:117
 #: templates/admin/form-builder/fields.php:84
-#: assets/js/dist/outerwhisper-form-builder.js:1529
-#: assets/js/dist/outerwhisper-form-builder.js:1577
-#: assets/js/dist/outerwhisper-form-builder.js:4845
-#: assets/js/dist/outerwhisper-form-builder.js:4848
-#: assets/js/dist/outerwhisper-form-frontend.js:1677
-#: assets/js/dist/outerwhisper-form-frontend.js:1725
+#: assets/js/dist/outerwhisper-form-builder.js:1538
+#: assets/js/dist/outerwhisper-form-builder.js:1586
+#: assets/js/dist/outerwhisper-form-builder.js:5268
+#: assets/js/dist/outerwhisper-form-builder.js:5271
+#: assets/js/dist/outerwhisper-form-frontend.js:1686
+#: assets/js/dist/outerwhisper-form-frontend.js:1734
 msgid "fields.name.name"
 msgstr "Name"
 
@@ -360,284 +361,284 @@ msgstr "Wie bewertest du unsere Seite?"
 msgid "admin.config.default_email"
 msgstr "E-Mail Addresse"
 
-#: includes/Helper/ConfigHelper.php:337
-#: assets/js/dist/outerwhisper-form-frontend.js:2976
-#: assets/js/dist/outerwhisper-form-frontend.js:3123
-#: assets/js/dist/outerwhisper-form-frontend.js:3139
+#: includes/Helper/ConfigHelper.php:339
+#: assets/js/dist/outerwhisper-form-frontend.js:2985
+#: assets/js/dist/outerwhisper-form-frontend.js:3132
+#: assets/js/dist/outerwhisper-form-frontend.js:3148
 msgid "confirmation.message.default"
 msgstr "<p>Danke für dein Feedback! Es hilft dabei, uns stetig zu verbessern.</p>"
 
-#: includes/Helper/ConfigHelper.php:343
+#: includes/Helper/ConfigHelper.php:345
 msgid "notification.subject.default"
 msgstr "Neues Feedback erhalten"
 
-#: includes/Helper/ConfigHelper.php:437
+#: includes/Helper/ConfigHelper.php:439
 msgid "admin.form_template.bug.title"
 msgstr "Fehler melden"
 
-#: includes/Helper/ConfigHelper.php:441
+#: includes/Helper/ConfigHelper.php:443
 msgid "admin.form_template.website.title"
 msgstr "Artikel-Zufriedenheit (mit Schritt 2)"
 
-#: includes/Helper/ConfigHelper.php:445
+#: includes/Helper/ConfigHelper.php:447
 msgid "admin.form_template.template-4.title"
 msgstr "Artikel-Zufriedenheit (ohne Schritt 2)"
 
-#: includes/Helper/ConfigHelper.php:449
-#: includes/Helper/FormHelper.php:128
+#: includes/Helper/ConfigHelper.php:451
+#: includes/Helper/FormHelper.php:137
 msgid "admin.initial_form.in_content.title"
 msgstr "Inhaltsfeedback"
 
-#: includes/Helper/ConfigHelper.php:453
-#: includes/Helper/FormHelper.php:140
+#: includes/Helper/ConfigHelper.php:455
+#: includes/Helper/FormHelper.php:149
 msgid "admin.initial_form.feedback_button.title"
 msgstr "Feedback-Button Formular"
 
-#: includes/Helper/ConfigHelper.php:457
-#: includes/Helper/FormHelper.php:161
+#: includes/Helper/ConfigHelper.php:459
+#: includes/Helper/FormHelper.php:170
 msgid "admin.initial_form.exit_intent.title"
 msgstr "Exit-Intent Formular"
 
-#: includes/Helper/ConfigHelper.php:461
+#: includes/Helper/ConfigHelper.php:463
 msgid "admin.form_template.blank.title"
 msgstr "Leeres Formular"
 
-#: includes/Helper/ConfigHelper.php:479
-#: includes/Helper/ConfigHelper.php:603
+#: includes/Helper/ConfigHelper.php:481
+#: includes/Helper/ConfigHelper.php:605
 msgid "admin.default.rating.label"
 msgstr "Wie zufrieden bist du mit unserem Service?"
 
-#: includes/Helper/ConfigHelper.php:486
+#: includes/Helper/ConfigHelper.php:488
 msgid "admin.default.step1.headline.label"
 msgstr "Wie zufrieden bist du mit dem Inhalt?"
 
-#: includes/Helper/ConfigHelper.php:487
+#: includes/Helper/ConfigHelper.php:489
 msgid "admin.default.step1.description.label"
 msgstr "Hilf uns dabei, besser zu werden."
 
-#: includes/Helper/ConfigHelper.php:492
+#: includes/Helper/ConfigHelper.php:494
 msgid "admin.default.step2.headline.label"
 msgstr "Verrate uns mehr?"
 
-#: includes/Helper/ConfigHelper.php:493
+#: includes/Helper/ConfigHelper.php:495
 msgid "admin.default.step2.description.label"
 msgstr "Was hat dir besonders gefallen oder was können wir optimieren?"
 
-#: includes/Helper/ConfigHelper.php:494
+#: includes/Helper/ConfigHelper.php:496
 msgid "admin.default.step2.textarea.label"
 msgstr "Was können wir besser machen?"
 
-#: includes/Helper/ConfigHelper.php:494
+#: includes/Helper/ConfigHelper.php:496
 msgid "admin.default.step2.textarea.placeholder"
 msgstr "Schreibe hier dein Feedback..."
 
-#: includes/Helper/ConfigHelper.php:495
+#: includes/Helper/ConfigHelper.php:497
 msgid "admin.default.step2.button.back.label"
 msgstr "Zurück"
 
-#: includes/Helper/ConfigHelper.php:496
+#: includes/Helper/ConfigHelper.php:498
 msgid "admin.default.step2.button.submit.label"
 msgstr "Absenden"
 
-#: includes/Helper/ConfigHelper.php:506
+#: includes/Helper/ConfigHelper.php:508
 msgid "admin.feedback_button.btn_improve.label"
 msgstr "Bewerte deine Erfahrungen"
 
-#: includes/Helper/ConfigHelper.php:523
+#: includes/Helper/ConfigHelper.php:525
 msgid "admin.feedback_button.btn_missing.label"
 msgstr "Was fehlt dir auf der Seite?"
 
-#: includes/Helper/ConfigHelper.php:540
+#: includes/Helper/ConfigHelper.php:542
 msgid "admin.feedback_button.btn_idea.label"
 msgstr "Hast du eine Idee?"
 
-#: includes/Helper/ConfigHelper.php:557
+#: includes/Helper/ConfigHelper.php:559
 msgid "admin.feedback_button.btn_problem.label"
 msgstr "Melde ein Problem"
 
-#: includes/Helper/ConfigHelper.php:574
+#: includes/Helper/ConfigHelper.php:576
 msgid "admin.feedback_button.btn_other.label"
 msgstr "Sonstiges Feedback"
 
-#: includes/Helper/ConfigHelper.php:593
+#: includes/Helper/ConfigHelper.php:595
 msgid "admin.feedback_button.step1.headline.label"
 msgstr "Wie können wir uns verbessern?"
 
-#: includes/Helper/ConfigHelper.php:602
+#: includes/Helper/ConfigHelper.php:604
 msgid "admin.feedback_button.step2.improve.headline.label"
 msgstr "Wie zufrieden bist du mit uns?"
 
-#: includes/Helper/ConfigHelper.php:606
+#: includes/Helper/ConfigHelper.php:608
 msgid "admin.feedback_button.step2.missing.headline.label"
 msgstr "Welches Feature fehlt dir?"
 
-#: includes/Helper/ConfigHelper.php:607
+#: includes/Helper/ConfigHelper.php:609
 msgid "admin.feedback_button.step2.missing.description.label"
 msgstr "Teile uns mit, welches Feature oder welche Funktion du auf unserer Seite vermisst."
 
-#: includes/Helper/ConfigHelper.php:608
+#: includes/Helper/ConfigHelper.php:610
 msgid "admin.feedback_button.step2.missing.textarea.label"
 msgstr "Was können wir besser machen?"
 
-#: includes/Helper/ConfigHelper.php:608
+#: includes/Helper/ConfigHelper.php:610
 msgid "admin.feedback_button.step2.missing.textarea.placeholder"
 msgstr "z.B. eine spezielle Tabelle oder Benachrichtigungen.."
 
-#: includes/Helper/ConfigHelper.php:609
+#: includes/Helper/ConfigHelper.php:611
 msgid "admin.feedback_button.step2.missing.button.label"
 msgstr "Absenden"
 
-#: includes/Helper/ConfigHelper.php:612
+#: includes/Helper/ConfigHelper.php:614
 msgid "admin.feedback_button.step2.idea.headline.label"
 msgstr "Welche Funktion würdest du dir wünschen?"
 
-#: includes/Helper/ConfigHelper.php:613
+#: includes/Helper/ConfigHelper.php:615
 msgid "admin.feedback_button.step2.idea.description.label"
 msgstr "Beschreibe uns deine Idee so genau wie möglich."
 
-#: includes/Helper/ConfigHelper.php:614
+#: includes/Helper/ConfigHelper.php:616
 msgid "admin.feedback_button.step2.idea.textarea.label"
 msgstr "Was können wir besser machen?"
 
-#: includes/Helper/ConfigHelper.php:614
+#: includes/Helper/ConfigHelper.php:616
 msgid "admin.feedback_button.step2.idea.textarea.placeholder"
 msgstr "Ich würde mir wünschen, dass..."
 
-#: includes/Helper/ConfigHelper.php:615
+#: includes/Helper/ConfigHelper.php:617
 msgid "admin.feedback_button.step2.idea.button.label"
 msgstr "Absenden"
 
-#: includes/Helper/ConfigHelper.php:618
+#: includes/Helper/ConfigHelper.php:620
 msgid "admin.feedback_button.step2.problem.headline.label"
 msgstr "Was ist das Problem?"
 
-#: includes/Helper/ConfigHelper.php:619
+#: includes/Helper/ConfigHelper.php:621
 msgid "admin.feedback_button.step2.problem.description.label"
 msgstr "Gib uns bitte möglichst viele Details zum Problem."
 
-#: includes/Helper/ConfigHelper.php:620
+#: includes/Helper/ConfigHelper.php:622
 msgid "admin.feedback_button.step2.problem.textarea.label"
 msgstr "Was können wir besser machen?"
 
-#: includes/Helper/ConfigHelper.php:620
+#: includes/Helper/ConfigHelper.php:622
 msgid "admin.feedback_button.step2.problem.textarea.placeholder"
 msgstr "Ich habe versucht... und dann ist das passiert..."
 
-#: includes/Helper/ConfigHelper.php:621
+#: includes/Helper/ConfigHelper.php:623
 msgid "admin.feedback_button.step2.problem.button.label"
 msgstr "Absenden"
 
-#: includes/Helper/ConfigHelper.php:624
+#: includes/Helper/ConfigHelper.php:626
 msgid "admin.feedback_button.step2.other.headline.label"
 msgstr "Was möchtest du uns mitteilen?"
 
-#: includes/Helper/ConfigHelper.php:625
+#: includes/Helper/ConfigHelper.php:627
 msgid "admin.feedback_button.step2.other.description.label"
 msgstr "Wir freuen uns über jedes Feedback, das du uns gibst."
 
-#: includes/Helper/ConfigHelper.php:626
+#: includes/Helper/ConfigHelper.php:628
 msgid "admin.feedback_button.step2.other.textarea.label"
 msgstr "Was können wir besser machen?"
 
-#: includes/Helper/ConfigHelper.php:626
+#: includes/Helper/ConfigHelper.php:628
 msgid "admin.feedback_button.step2.other.textarea.placeholder"
 msgstr "Teile uns hier deine Gedanken mit..."
 
-#: includes/Helper/ConfigHelper.php:627
+#: includes/Helper/ConfigHelper.php:629
 msgid "admin.feedback_button.step2.other.button.label"
 msgstr "Absenden"
 
-#: includes/Helper/ConfigHelper.php:636
+#: includes/Helper/ConfigHelper.php:638
 msgid "admin.exit_intent.rating.label"
 msgstr "Wie zufrieden bist du mit unserem Service?"
 
-#: includes/Helper/ConfigHelper.php:651
+#: includes/Helper/ConfigHelper.php:653
 msgid "admin.exit_intent.headline.label"
 msgstr "Warte! Bevor du gehst..."
 
-#: includes/Helper/ConfigHelper.php:658
+#: includes/Helper/ConfigHelper.php:660
 msgid "admin.exit_intent.description.label"
 msgstr "Wie zufrieden warst du mit dem Inhalt unserer Seite?"
 
-#: includes/Helper/ConfigHelper.php:669
+#: includes/Helper/ConfigHelper.php:671
 msgid "admin.exit_intent.step2.headline.label"
 msgstr "Erzähle uns mehr"
 
-#: includes/Helper/ConfigHelper.php:675
+#: includes/Helper/ConfigHelper.php:677
 msgid "admin.exit_intent.step2.textarea.label"
 msgstr "Was können wir besser machen? (Optional)"
 
-#: includes/Helper/ConfigHelper.php:677
+#: includes/Helper/ConfigHelper.php:679
 msgid "admin.exit_intent.step2.textarea.placeholder"
 msgstr "Dein Feedback hilft uns sehr..."
 
-#: includes/Helper/ConfigHelper.php:683
+#: includes/Helper/ConfigHelper.php:685
 msgid "admin.exit_intent.step2.button.label"
 msgstr "Feedback absenden"
 
-#: includes/Helper/ConfigHelper.php:702
+#: includes/Helper/ConfigHelper.php:704
 msgid "admin.template2.headline.label"
 msgstr "Fehler melden"
 
-#: includes/Helper/ConfigHelper.php:703
+#: includes/Helper/ConfigHelper.php:705
 msgid "admin.template2.description.label"
 msgstr "Bitte beschreibe das Problem so detailliert wie möglich."
 
-#: includes/Helper/ConfigHelper.php:704
+#: includes/Helper/ConfigHelper.php:706
 msgid "admin.template2.textarea.label"
 msgstr "Fehlerbeschreibung:"
 
-#: includes/Helper/ConfigHelper.php:704
+#: includes/Helper/ConfigHelper.php:706
 msgid "admin.template2.textarea.placeholder"
 msgstr "Welcher Fehler ist aufgetreten und auf welcher Seite?"
 
-#: includes/Helper/ConfigHelper.php:705
+#: includes/Helper/ConfigHelper.php:707
 msgid "admin.template2.button.label"
 msgstr "Fehlerbericht senden"
 
-#: includes/Helper/ConfigHelper.php:714
+#: includes/Helper/ConfigHelper.php:716
 msgid "admin.template3.rating.label"
 msgstr "Wie bewertest du den Artikel?"
 
-#: includes/Helper/ConfigHelper.php:729
+#: includes/Helper/ConfigHelper.php:731
 msgid "admin.template3.step1.headline.label"
 msgstr "Artikelbewertung"
 
-#: includes/Helper/ConfigHelper.php:734
+#: includes/Helper/ConfigHelper.php:736
 msgid "admin.template3.step2.headline.label"
 msgstr "Welche Informationen haben dir gefehlt?"
 
-#: includes/Helper/ConfigHelper.php:735
+#: includes/Helper/ConfigHelper.php:737
 msgid "admin.template3.step2.textarea.label"
 msgstr "Welche Informationen suchst du?"
 
-#: includes/Helper/ConfigHelper.php:735
+#: includes/Helper/ConfigHelper.php:737
 msgid "admin.template3.step2.textarea.placeholder"
 msgstr "Welche Informationen suchst du?"
 
-#: includes/Helper/ConfigHelper.php:736
+#: includes/Helper/ConfigHelper.php:738
 msgid "admin.template3.step2.button.label"
 msgstr "Senden"
 
-#: includes/Helper/ConfigHelper.php:746
+#: includes/Helper/ConfigHelper.php:748
 msgid "admin.template4.rating.label"
 msgstr "Wie bewertest du den Artikel?"
 
-#: includes/Helper/ConfigHelper.php:761
+#: includes/Helper/ConfigHelper.php:763
 msgid "admin.template4.step1.headline.label"
 msgstr "Artikelbewertung"
 
-#: includes/Helper/ConfigHelper.php:792
-#: assets/js/dist/outerwhisper-form-builder.js:2059
+#: includes/Helper/ConfigHelper.php:794
+#: assets/js/dist/outerwhisper-form-builder.js:2474
 msgid "admin.conditions.options.posts"
 msgstr "Beiträge"
 
-#: includes/Helper/ConfigHelper.php:795
-#: assets/js/dist/outerwhisper-form-builder.js:2058
+#: includes/Helper/ConfigHelper.php:797
+#: assets/js/dist/outerwhisper-form-builder.js:2473
 msgid "admin.conditions.options.pages"
 msgstr "Seiten"
 
-#: includes/Helper/FormDataSanitizer.php:751
+#: includes/Helper/FormDataSanitizer.php:778
 msgid "Invalid form configuration."
 msgstr ""
 
@@ -796,46 +797,51 @@ msgid "admin.form_list.name"
 msgstr "Name"
 
 #: includes/Lists/FormListTable.php:39
+#: templates/admin/form-builder/general.php:32
+msgid "admin.builder.general.form_language.label"
+msgstr "Sprache dieses Formulars"
+
+#: includes/Lists/FormListTable.php:40
 msgid "admin.form_list.status"
 msgstr "Status"
 
-#: includes/Lists/FormListTable.php:40
+#: includes/Lists/FormListTable.php:41
 msgid "admin.form_list.shortcode"
 msgstr "Shortcode"
 
-#: includes/Lists/FormListTable.php:41
+#: includes/Lists/FormListTable.php:42
 msgid "admin.form_list.updated"
 msgstr "Aktualisiert"
 
-#: includes/Lists/FormListTable.php:62
+#: includes/Lists/FormListTable.php:75
 msgid "admin.form_list.status.paused"
 msgstr "Pausiert"
 
-#: includes/Lists/FormListTable.php:67
+#: includes/Lists/FormListTable.php:80
 msgid "admin.form_list.status.live"
 msgstr "Live"
 
-#: includes/Lists/FormListTable.php:71
+#: includes/Lists/FormListTable.php:84
 msgid "admin.form_list.status.admin_only"
 msgstr "Admin-Only"
 
-#: includes/Lists/FormListTable.php:101
+#: includes/Lists/FormListTable.php:114
 msgid "admin.form_list.actions.edit"
 msgstr "Bearbeiten"
 
-#: includes/Lists/FormListTable.php:109
+#: includes/Lists/FormListTable.php:122
 msgid "admin.form_list.actions.duplicate"
 msgstr "Duplizieren"
 
-#: includes/Lists/FormListTable.php:117
+#: includes/Lists/FormListTable.php:130
 msgid "admin.form_list.actions.delete"
 msgstr "Löschen"
 
-#: includes/Lists/FormListTable.php:141
+#: includes/Lists/FormListTable.php:154
 msgid "admin.form_list.no_forms"
 msgstr "Keine Formulare gefunden."
 
-#: includes/Lists/FormListTable.php:148
+#: includes/Lists/FormListTable.php:161
 msgid "You do not have permission to access this page."
 msgstr ""
 
@@ -1844,40 +1850,40 @@ msgid "admin.builder.fields.placeholder.label"
 msgstr "Platzhalter"
 
 #: templates/admin/form-builder/fields.php:288
-#: assets/js/dist/outerwhisper-form-builder.js:1532
-#: assets/js/dist/outerwhisper-form-builder.js:1537
-#: assets/js/dist/outerwhisper-form-builder.js:1575
-#: assets/js/dist/outerwhisper-form-builder.js:4855
-#: assets/js/dist/outerwhisper-form-builder.js:4861
-#: assets/js/dist/outerwhisper-form-builder.js:4869
-#: assets/js/dist/outerwhisper-form-builder.js:4878
-#: assets/js/dist/outerwhisper-form-frontend.js:1680
-#: assets/js/dist/outerwhisper-form-frontend.js:1685
-#: assets/js/dist/outerwhisper-form-frontend.js:1723
+#: assets/js/dist/outerwhisper-form-builder.js:1541
+#: assets/js/dist/outerwhisper-form-builder.js:1546
+#: assets/js/dist/outerwhisper-form-builder.js:1584
+#: assets/js/dist/outerwhisper-form-builder.js:5278
+#: assets/js/dist/outerwhisper-form-builder.js:5284
+#: assets/js/dist/outerwhisper-form-builder.js:5292
+#: assets/js/dist/outerwhisper-form-builder.js:5301
+#: assets/js/dist/outerwhisper-form-frontend.js:1689
+#: assets/js/dist/outerwhisper-form-frontend.js:1694
+#: assets/js/dist/outerwhisper-form-frontend.js:1732
 msgid "fields.name.first_name"
 msgstr "Vorname"
 
 #: templates/admin/form-builder/fields.php:289
-#: assets/js/dist/outerwhisper-form-builder.js:1538
-#: assets/js/dist/outerwhisper-form-builder.js:1581
-#: assets/js/dist/outerwhisper-form-builder.js:4872
-#: assets/js/dist/outerwhisper-form-builder.js:4879
-#: assets/js/dist/outerwhisper-form-frontend.js:1686
-#: assets/js/dist/outerwhisper-form-frontend.js:1729
+#: assets/js/dist/outerwhisper-form-builder.js:1547
+#: assets/js/dist/outerwhisper-form-builder.js:1590
+#: assets/js/dist/outerwhisper-form-builder.js:5295
+#: assets/js/dist/outerwhisper-form-builder.js:5302
+#: assets/js/dist/outerwhisper-form-frontend.js:1695
+#: assets/js/dist/outerwhisper-form-frontend.js:1738
 msgid "fields.name.middle_name"
 msgstr "Zweitname"
 
 #: templates/admin/form-builder/fields.php:290
-#: assets/js/dist/outerwhisper-form-builder.js:1533
-#: assets/js/dist/outerwhisper-form-builder.js:1539
-#: assets/js/dist/outerwhisper-form-builder.js:1584
-#: assets/js/dist/outerwhisper-form-builder.js:4858
-#: assets/js/dist/outerwhisper-form-builder.js:4862
-#: assets/js/dist/outerwhisper-form-builder.js:4875
-#: assets/js/dist/outerwhisper-form-builder.js:4880
-#: assets/js/dist/outerwhisper-form-frontend.js:1681
-#: assets/js/dist/outerwhisper-form-frontend.js:1687
-#: assets/js/dist/outerwhisper-form-frontend.js:1732
+#: assets/js/dist/outerwhisper-form-builder.js:1542
+#: assets/js/dist/outerwhisper-form-builder.js:1548
+#: assets/js/dist/outerwhisper-form-builder.js:1593
+#: assets/js/dist/outerwhisper-form-builder.js:5281
+#: assets/js/dist/outerwhisper-form-builder.js:5285
+#: assets/js/dist/outerwhisper-form-builder.js:5298
+#: assets/js/dist/outerwhisper-form-builder.js:5303
+#: assets/js/dist/outerwhisper-form-frontend.js:1690
+#: assets/js/dist/outerwhisper-form-frontend.js:1696
+#: assets/js/dist/outerwhisper-form-frontend.js:1741
 msgid "fields.name.last_name"
 msgstr "Nachname"
 
@@ -1958,18 +1964,18 @@ msgid "fields.email.confirmation_activation"
 msgstr "Bestätigungsfeld aktivieren"
 
 #: templates/admin/form-builder/fields.php:430
-#: assets/js/dist/outerwhisper-form-builder.js:903
-#: assets/js/dist/outerwhisper-form-builder.js:1608
-#: assets/js/dist/outerwhisper-form-frontend.js:1051
-#: assets/js/dist/outerwhisper-form-frontend.js:1756
+#: assets/js/dist/outerwhisper-form-builder.js:912
+#: assets/js/dist/outerwhisper-form-builder.js:1617
+#: assets/js/dist/outerwhisper-form-frontend.js:1060
+#: assets/js/dist/outerwhisper-form-frontend.js:1765
 msgid "fields.email.placeholder"
 msgstr "E-Mail-Adresse"
 
 #: templates/admin/form-builder/fields.php:431
-#: assets/js/dist/outerwhisper-form-builder.js:904
-#: assets/js/dist/outerwhisper-form-builder.js:1610
-#: assets/js/dist/outerwhisper-form-frontend.js:1052
-#: assets/js/dist/outerwhisper-form-frontend.js:1758
+#: assets/js/dist/outerwhisper-form-builder.js:913
+#: assets/js/dist/outerwhisper-form-builder.js:1619
+#: assets/js/dist/outerwhisper-form-frontend.js:1061
+#: assets/js/dist/outerwhisper-form-frontend.js:1767
 msgid "fields.email.confirmation_placeholder"
 msgstr "E-Mail bestätigen"
 
@@ -2091,22 +2097,116 @@ msgid "admin.builder.general.form_name.description"
 msgstr "Ermöglicht das Identifizieren des Feedback-Formulars in der administrativen Liste."
 
 #: templates/admin/form-builder/general.php:29
+msgid "admin.builder.general.translations.title"
+msgstr "Formularsprache & Übersetzungen"
+
+#: templates/admin/form-builder/general.php:34
+#: assets/js/dist/outerwhisper-form-builder.js:53
+#: assets/js/dist/outerwhisper-form-builder.js:2091
+#: assets/js/dist/outerwhisper-form-frontend.js:57
+msgid "admin.builder.general.form_language.all"
+msgstr "Alle Sprachen"
+
+#: templates/admin/form-builder/general.php:35
+#: assets/js/dist/outerwhisper-form-builder.js:54
+#: assets/js/dist/outerwhisper-form-builder.js:2092
+#: assets/js/dist/outerwhisper-form-frontend.js:58
+msgid "admin.builder.general.form_language.de"
+msgstr "Deutsch"
+
+#: templates/admin/form-builder/general.php:36
+#: assets/js/dist/outerwhisper-form-builder.js:55
+#: assets/js/dist/outerwhisper-form-builder.js:2093
+#: assets/js/dist/outerwhisper-form-frontend.js:59
+msgid "admin.builder.general.form_language.en"
+msgstr "Englisch"
+
+#: templates/admin/form-builder/general.php:37
+#: assets/js/dist/outerwhisper-form-builder.js:56
+#: assets/js/dist/outerwhisper-form-builder.js:2094
+#: assets/js/dist/outerwhisper-form-frontend.js:60
+msgid "admin.builder.general.form_language.fr"
+msgstr "Französisch"
+
+#: templates/admin/form-builder/general.php:38
+#: assets/js/dist/outerwhisper-form-builder.js:57
+#: assets/js/dist/outerwhisper-form-builder.js:2095
+#: assets/js/dist/outerwhisper-form-frontend.js:61
+msgid "admin.builder.general.form_language.es"
+msgstr "Spanisch"
+
+#: templates/admin/form-builder/general.php:39
+#: assets/js/dist/outerwhisper-form-builder.js:58
+#: assets/js/dist/outerwhisper-form-builder.js:2096
+#: assets/js/dist/outerwhisper-form-frontend.js:62
+msgid "admin.builder.general.form_language.it"
+msgstr "Italienisch"
+
+#: templates/admin/form-builder/general.php:40
+#: assets/js/dist/outerwhisper-form-builder.js:59
+#: assets/js/dist/outerwhisper-form-builder.js:2097
+#: assets/js/dist/outerwhisper-form-frontend.js:63
+msgid "admin.builder.general.form_language.nl"
+msgstr "Niederländisch"
+
+#: templates/admin/form-builder/general.php:42
+msgid "admin.builder.general.form_language.description"
+msgstr "Bestimmt, in welcher Sprachversion deiner Website dieses Formular angezeigt werden soll. Stimmt die Seitensprache nicht überein, wird stattdessen ein passendes verknüpftes Formular ausgespielt."
+
+#: templates/admin/form-builder/general.php:49
+msgid "admin.builder.general.translations.all_hint"
+msgstr "Wähle zuerst eine spezifische Formularsprache aus, um Übersetzungen zu verknüpfen."
+
+#: templates/admin/form-builder/general.php:53
+msgid "admin.builder.general.translations.linked_versions"
+msgstr "Verknüpfte Sprachversionen"
+
+#: templates/admin/form-builder/general.php:59
+msgid "admin.builder.general.translations.add_btn"
+msgstr "Übersetzung hinzufügen"
+
+#: templates/admin/form-builder/general.php:62
+msgid "admin.builder.general.translations.picker.aria_label"
+msgstr "Übersetzung verknüpfen"
+
+#: templates/admin/form-builder/general.php:65
+msgid "admin.builder.general.translations.picker.target_lang"
+msgstr "Zielsprache"
+
+#: templates/admin/form-builder/general.php:69
+msgid "admin.builder.general.translations.picker.select_form"
+msgstr "Formular auswählen"
+
+#: templates/admin/form-builder/general.php:74
+#: assets/js/dist/outerwhisper-form-builder.js:2220
+msgid "admin.builder.general.translations.picker.empty"
+msgstr "Keine weiteren verknüpfbaren Formulare gefunden."
+
+#: templates/admin/form-builder/general.php:77
+msgid "admin.builder.general.translations.picker.cancel"
+msgstr "Abbrechen"
+
+#: templates/admin/form-builder/general.php:78
+msgid "admin.builder.general.translations.picker.confirm"
+msgstr "Verknüpfen"
+
+#: templates/admin/form-builder/general.php:85
 msgid "admin.builder.general.custom_classes.label"
 msgstr "Eigene CSS-Klassen für den Wrapper"
 
-#: templates/admin/form-builder/general.php:30
+#: templates/admin/form-builder/general.php:86
 msgid "admin.builder.general.custom_classes.default"
 msgstr "outerwhisper-widget-shadow outerwhisper-custom-style-dark"
 
-#: templates/admin/form-builder/general.php:30
+#: templates/admin/form-builder/general.php:86
 msgid "admin.builder.general.custom_classes.placeholder"
 msgstr "outerwhisper-mycustom-css"
 
-#: templates/admin/form-builder/general.php:31
+#: templates/admin/form-builder/general.php:87
 msgid "admin.builder.general.custom_classes.description"
 msgstr "Zur manuellen Überschreibung der Standardstile im WordPress-Theme."
 
-#: templates/admin/form-builder/general.php:36
+#: templates/admin/form-builder/general.php:92
 msgid "admin.builder.general.honeypot.label"
 msgstr "Anti-Spam (Honeypot-Verfahren aktivieren)"
 
@@ -3132,9 +3232,9 @@ msgid "admin.page.dashboard.trend.score"
 msgstr "Score"
 
 #: assets/js/dist/outerwhisper-admin.js:632
-#: assets/js/dist/outerwhisper-form-builder.js:933
-#: assets/js/dist/outerwhisper-form-builder.js:4350
-#: assets/js/dist/outerwhisper-form-frontend.js:1081
+#: assets/js/dist/outerwhisper-form-builder.js:942
+#: assets/js/dist/outerwhisper-form-builder.js:4765
+#: assets/js/dist/outerwhisper-form-frontend.js:1090
 msgid "fields.unnamed"
 msgstr "Unbenannt"
 
@@ -3146,639 +3246,690 @@ msgstr "Möchtest du das Formular \"{name}\" wirklich unwiderruflich löschen? D
 msgid "admin.feedback.saving"
 msgstr "Speichern..."
 
-#: assets/js/dist/outerwhisper-form-builder.js:520
-#: assets/js/dist/outerwhisper-form-frontend.js:524
+#: assets/js/dist/outerwhisper-form-builder.js:529
+#: assets/js/dist/outerwhisper-form-frontend.js:533
 msgid "admin.builder.default_step2.headline"
 msgstr "Erzähle uns mehr"
 
-#: assets/js/dist/outerwhisper-form-builder.js:521
-#: assets/js/dist/outerwhisper-form-frontend.js:525
+#: assets/js/dist/outerwhisper-form-builder.js:530
+#: assets/js/dist/outerwhisper-form-frontend.js:534
 msgid "admin.builder.default_step2.textarea_label"
 msgstr "Was können wir besser machen?"
 
-#: assets/js/dist/outerwhisper-form-builder.js:521
-#: assets/js/dist/outerwhisper-form-frontend.js:525
+#: assets/js/dist/outerwhisper-form-builder.js:530
+#: assets/js/dist/outerwhisper-form-frontend.js:534
 msgid "admin.builder.default_step2.textarea_placeholder"
 msgstr "Schreibe hier dein Feedback..."
 
-#: assets/js/dist/outerwhisper-form-builder.js:522
-#: assets/js/dist/outerwhisper-form-frontend.js:526
+#: assets/js/dist/outerwhisper-form-builder.js:531
+#: assets/js/dist/outerwhisper-form-frontend.js:535
 msgid "admin.builder.default_step2.button_label"
 msgstr "Feedback senden"
 
-#: assets/js/dist/outerwhisper-form-builder.js:733
-#: assets/js/dist/outerwhisper-form-builder.js:816
-#: assets/js/dist/outerwhisper-form-frontend.js:737
-#: assets/js/dist/outerwhisper-form-frontend.js:820
+#: assets/js/dist/outerwhisper-form-builder.js:742
+#: assets/js/dist/outerwhisper-form-builder.js:825
+#: assets/js/dist/outerwhisper-form-frontend.js:746
+#: assets/js/dist/outerwhisper-form-frontend.js:829
 msgid "admin.builder.unlink_values"
 msgstr "Werte entkoppeln"
 
-#: assets/js/dist/outerwhisper-form-builder.js:744
-#: assets/js/dist/outerwhisper-form-builder.js:819
-#: assets/js/dist/outerwhisper-form-frontend.js:748
-#: assets/js/dist/outerwhisper-form-frontend.js:823
+#: assets/js/dist/outerwhisper-form-builder.js:753
+#: assets/js/dist/outerwhisper-form-builder.js:828
+#: assets/js/dist/outerwhisper-form-frontend.js:757
+#: assets/js/dist/outerwhisper-form-frontend.js:832
 msgid "admin.builder.link_values"
 msgstr "Werte verknüpfen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:850
-#: assets/js/dist/outerwhisper-form-frontend.js:998
+#: assets/js/dist/outerwhisper-form-builder.js:859
+#: assets/js/dist/outerwhisper-form-frontend.js:1007
 msgid "admin.builder.default_feedback_placeholder"
 msgstr "Hier dein Feedback eingeben..."
 
-#: assets/js/dist/outerwhisper-form-builder.js:861
-#: assets/js/dist/outerwhisper-form-builder.js:865
+#: assets/js/dist/outerwhisper-form-builder.js:870
 #: assets/js/dist/outerwhisper-form-builder.js:874
-#: assets/js/dist/outerwhisper-form-builder.js:878
-#: assets/js/dist/outerwhisper-form-builder.js:884
-#: assets/js/dist/outerwhisper-form-builder.js:888
-#: assets/js/dist/outerwhisper-form-builder.js:1665
-#: assets/js/dist/outerwhisper-form-builder.js:1669
-#: assets/js/dist/outerwhisper-form-builder.js:1672
-#: assets/js/dist/outerwhisper-form-builder.js:1676
-#: assets/js/dist/outerwhisper-form-builder.js:1679
-#: assets/js/dist/outerwhisper-form-builder.js:1683
-#: assets/js/dist/outerwhisper-form-frontend.js:1009
-#: assets/js/dist/outerwhisper-form-frontend.js:1013
+#: assets/js/dist/outerwhisper-form-builder.js:883
+#: assets/js/dist/outerwhisper-form-builder.js:887
+#: assets/js/dist/outerwhisper-form-builder.js:893
+#: assets/js/dist/outerwhisper-form-builder.js:897
+#: assets/js/dist/outerwhisper-form-builder.js:1674
+#: assets/js/dist/outerwhisper-form-builder.js:1678
+#: assets/js/dist/outerwhisper-form-builder.js:1681
+#: assets/js/dist/outerwhisper-form-builder.js:1685
+#: assets/js/dist/outerwhisper-form-builder.js:1688
+#: assets/js/dist/outerwhisper-form-builder.js:1692
+#: assets/js/dist/outerwhisper-form-frontend.js:1018
 #: assets/js/dist/outerwhisper-form-frontend.js:1022
-#: assets/js/dist/outerwhisper-form-frontend.js:1026
-#: assets/js/dist/outerwhisper-form-frontend.js:1032
-#: assets/js/dist/outerwhisper-form-frontend.js:1036
-#: assets/js/dist/outerwhisper-form-frontend.js:1813
-#: assets/js/dist/outerwhisper-form-frontend.js:1817
-#: assets/js/dist/outerwhisper-form-frontend.js:1820
-#: assets/js/dist/outerwhisper-form-frontend.js:1824
-#: assets/js/dist/outerwhisper-form-frontend.js:1827
-#: assets/js/dist/outerwhisper-form-frontend.js:1831
+#: assets/js/dist/outerwhisper-form-frontend.js:1031
+#: assets/js/dist/outerwhisper-form-frontend.js:1035
+#: assets/js/dist/outerwhisper-form-frontend.js:1041
+#: assets/js/dist/outerwhisper-form-frontend.js:1045
+#: assets/js/dist/outerwhisper-form-frontend.js:1822
+#: assets/js/dist/outerwhisper-form-frontend.js:1826
+#: assets/js/dist/outerwhisper-form-frontend.js:1829
+#: assets/js/dist/outerwhisper-form-frontend.js:1833
+#: assets/js/dist/outerwhisper-form-frontend.js:1836
+#: assets/js/dist/outerwhisper-form-frontend.js:1840
 msgid "fields.choices_list.general"
 msgstr "Allgemeine Frage"
 
-#: assets/js/dist/outerwhisper-form-builder.js:862
-#: assets/js/dist/outerwhisper-form-builder.js:875
-#: assets/js/dist/outerwhisper-form-builder.js:885
-#: assets/js/dist/outerwhisper-form-builder.js:1666
-#: assets/js/dist/outerwhisper-form-builder.js:1673
-#: assets/js/dist/outerwhisper-form-builder.js:1680
-#: assets/js/dist/outerwhisper-form-frontend.js:1010
-#: assets/js/dist/outerwhisper-form-frontend.js:1023
-#: assets/js/dist/outerwhisper-form-frontend.js:1033
-#: assets/js/dist/outerwhisper-form-frontend.js:1814
-#: assets/js/dist/outerwhisper-form-frontend.js:1821
-#: assets/js/dist/outerwhisper-form-frontend.js:1828
+#: assets/js/dist/outerwhisper-form-builder.js:871
+#: assets/js/dist/outerwhisper-form-builder.js:884
+#: assets/js/dist/outerwhisper-form-builder.js:894
+#: assets/js/dist/outerwhisper-form-builder.js:1675
+#: assets/js/dist/outerwhisper-form-builder.js:1682
+#: assets/js/dist/outerwhisper-form-builder.js:1689
+#: assets/js/dist/outerwhisper-form-frontend.js:1019
+#: assets/js/dist/outerwhisper-form-frontend.js:1032
+#: assets/js/dist/outerwhisper-form-frontend.js:1042
+#: assets/js/dist/outerwhisper-form-frontend.js:1823
+#: assets/js/dist/outerwhisper-form-frontend.js:1830
+#: assets/js/dist/outerwhisper-form-frontend.js:1837
 msgid "fields.choices_list.pre_purchase"
 msgstr "Fragen vor dem Kauf"
 
-#: assets/js/dist/outerwhisper-form-builder.js:863
-#: assets/js/dist/outerwhisper-form-builder.js:876
-#: assets/js/dist/outerwhisper-form-builder.js:886
-#: assets/js/dist/outerwhisper-form-builder.js:1667
-#: assets/js/dist/outerwhisper-form-builder.js:1674
-#: assets/js/dist/outerwhisper-form-builder.js:1681
-#: assets/js/dist/outerwhisper-form-frontend.js:1011
-#: assets/js/dist/outerwhisper-form-frontend.js:1024
-#: assets/js/dist/outerwhisper-form-frontend.js:1034
-#: assets/js/dist/outerwhisper-form-frontend.js:1815
-#: assets/js/dist/outerwhisper-form-frontend.js:1822
-#: assets/js/dist/outerwhisper-form-frontend.js:1829
+#: assets/js/dist/outerwhisper-form-builder.js:872
+#: assets/js/dist/outerwhisper-form-builder.js:885
+#: assets/js/dist/outerwhisper-form-builder.js:895
+#: assets/js/dist/outerwhisper-form-builder.js:1676
+#: assets/js/dist/outerwhisper-form-builder.js:1683
+#: assets/js/dist/outerwhisper-form-builder.js:1690
+#: assets/js/dist/outerwhisper-form-frontend.js:1020
+#: assets/js/dist/outerwhisper-form-frontend.js:1033
+#: assets/js/dist/outerwhisper-form-frontend.js:1043
+#: assets/js/dist/outerwhisper-form-frontend.js:1824
+#: assets/js/dist/outerwhisper-form-frontend.js:1831
+#: assets/js/dist/outerwhisper-form-frontend.js:1838
 msgid "fields.choices_list.technical_support"
 msgstr "Technischer Support"
 
-#: assets/js/dist/outerwhisper-form-builder.js:1036
-#: assets/js/dist/outerwhisper-form-frontend.js:1184
+#: assets/js/dist/outerwhisper-form-builder.js:1045
+#: assets/js/dist/outerwhisper-form-frontend.js:1193
 msgid "admin.builder.submit_action"
 msgstr "Absenden-Aktion"
 
-#: assets/js/dist/outerwhisper-form-builder.js:1036
-#: assets/js/dist/outerwhisper-form-frontend.js:1184
+#: assets/js/dist/outerwhisper-form-builder.js:1045
+#: assets/js/dist/outerwhisper-form-frontend.js:1193
 msgid "admin.builder.back_action"
 msgstr "Zurück zu Schritt 1"
 
-#: assets/js/dist/outerwhisper-form-builder.js:1045
-#: assets/js/dist/outerwhisper-form-builder.js:1132
-#: assets/js/dist/outerwhisper-form-frontend.js:1193
-#: assets/js/dist/outerwhisper-form-frontend.js:1280
+#: assets/js/dist/outerwhisper-form-builder.js:1054
+#: assets/js/dist/outerwhisper-form-builder.js:1141
+#: assets/js/dist/outerwhisper-form-frontend.js:1202
+#: assets/js/dist/outerwhisper-form-frontend.js:1289
 msgid "admin.builder.step2_connected"
 msgstr "Verknüpft mit Schritt 2"
 
-#: assets/js/dist/outerwhisper-form-builder.js:1247
-#: assets/js/dist/outerwhisper-form-builder.js:1266
-#: assets/js/dist/outerwhisper-form-frontend.js:1395
-#: assets/js/dist/outerwhisper-form-frontend.js:1414
+#: assets/js/dist/outerwhisper-form-builder.js:1256
+#: assets/js/dist/outerwhisper-form-builder.js:1275
+#: assets/js/dist/outerwhisper-form-frontend.js:1404
+#: assets/js/dist/outerwhisper-form-frontend.js:1423
 msgid "fields.choices_list.placeholder"
 msgstr "Bitte wählen..."
 
-#: assets/js/dist/outerwhisper-form-builder.js:1705
-#: assets/js/dist/outerwhisper-form-frontend.js:1853
+#: assets/js/dist/outerwhisper-form-builder.js:1714
+#: assets/js/dist/outerwhisper-form-frontend.js:1862
 msgid "fields.choices_list.drag_to_sort"
 msgstr "Passe die Reihenfolge an"
 
-#: assets/js/dist/outerwhisper-form-builder.js:1709
-#: assets/js/dist/outerwhisper-form-frontend.js:1857
+#: assets/js/dist/outerwhisper-form-builder.js:1718
+#: assets/js/dist/outerwhisper-form-frontend.js:1866
 msgid "fields.choices_list.set_as_default"
 msgstr "Option als Standard setzen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:1843
-#: assets/js/dist/outerwhisper-form-frontend.js:1991
+#: assets/js/dist/outerwhisper-form-builder.js:1852
+#: assets/js/dist/outerwhisper-form-frontend.js:2000
 msgid "fields.choices_list.add_option"
 msgstr "Option hinzufügen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:1865
-#: assets/js/dist/outerwhisper-form-frontend.js:2013
+#: assets/js/dist/outerwhisper-form-builder.js:1874
+#: assets/js/dist/outerwhisper-form-frontend.js:2022
 msgid "fields.choices_list.remove_option"
 msgstr "Option entfernen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:1869
-#: assets/js/dist/outerwhisper-form-frontend.js:2017
+#: assets/js/dist/outerwhisper-form-builder.js:1878
+#: assets/js/dist/outerwhisper-form-frontend.js:2026
 msgid "fields.choices_list.at_least_one_option"
 msgstr "Mindestens eine Option muss vorhanden sein."
 
-#: assets/js/dist/outerwhisper-form-builder.js:1953
+#: assets/js/dist/outerwhisper-form-builder.js:1962
 msgid "admin.builder.reset_preview"
 msgstr "Vorschau zurücksetzen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:1998
+#: assets/js/dist/outerwhisper-form-builder.js:2007
 msgid "admin.builder.use_template"
 msgstr "Vorlage nutzen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2007
+#: assets/js/dist/outerwhisper-form-builder.js:2016
 msgid "admin.confirm.load_template"
 msgstr "Möchtest du diese Vorlage wirklich laden? Dadurch wird dein aktueller Entwurf überschrieben."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2019
+#: assets/js/dist/outerwhisper-form-builder.js:2028
 msgid "admin.toast.template_loaded"
 msgstr "Template \"{title}\" geladen!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2064
+#: assets/js/dist/outerwhisper-form-builder.js:2125
+#: assets/js/dist/outerwhisper-form-builder.js:2134
+#: assets/js/dist/outerwhisper-form-builder.js:2140
+#: assets/js/dist/outerwhisper-form-builder.js:2324
+msgid "admin.builder.general.translations.form_fallback"
+msgstr "Formular #{id}"
+
+#: assets/js/dist/outerwhisper-form-builder.js:2220
+msgid "admin.builder.general.translations.loading_forms"
+msgstr "Formulare werden geladen..."
+
+#: assets/js/dist/outerwhisper-form-builder.js:2245
+msgid "admin.builder.general.translations.all_linked"
+msgstr "Alle Sprachen bereits verknüpft"
+
+#: assets/js/dist/outerwhisper-form-builder.js:2287
+msgid "admin.builder.general.translations.unlink"
+msgstr "Verknüpfung lösen"
+
+#: assets/js/dist/outerwhisper-form-builder.js:2288
+msgid "admin.builder.general.translations.unlink_aria"
+msgstr "Verknüpfung für {lang} lösen"
+
+#: assets/js/dist/outerwhisper-form-builder.js:2308
+msgid "admin.builder.general.translations.current_form"
+msgstr "Aktuelles Formular"
+
+#: assets/js/dist/outerwhisper-form-builder.js:2313
+msgid "admin.builder.general.translations.current_form_meta"
+msgstr "ID: {id} · Aktuelles Formular"
+
+#: assets/js/dist/outerwhisper-form-builder.js:2325
+msgid "admin.builder.general.translations.translation_meta"
+msgstr "ID: {id} · Übersetzung"
+
+#: assets/js/dist/outerwhisper-form-builder.js:2327
+msgid "admin.builder.general.translations.loading_form_id"
+msgstr "Wird geladen... (ID: {id})"
+
+#: assets/js/dist/outerwhisper-form-builder.js:2329
+msgid "admin.builder.general.translations.form_not_found"
+msgstr "Formular nicht gefunden"
+
+#: assets/js/dist/outerwhisper-form-builder.js:2330
+msgid "admin.builder.general.translations.orphaned_meta"
+msgstr "ID: {id} · Verknüpfung verwaist"
+
+#: assets/js/dist/outerwhisper-form-builder.js:2446
+msgid "admin.builder.general.translations.toast_linked"
+msgstr "Übersetzung ({lang}) verknüpft."
+
+#: assets/js/dist/outerwhisper-form-builder.js:2479
 msgid "admin.conditions.page_type.label"
 msgstr "Seitentyp"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2069
-#: assets/js/dist/outerwhisper-form-builder.js:2081
+#: assets/js/dist/outerwhisper-form-builder.js:2484
+#: assets/js/dist/outerwhisper-form-builder.js:2496
 msgid "admin.conditions.operators.in"
 msgstr "ist eins von"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2076
+#: assets/js/dist/outerwhisper-form-builder.js:2491
 msgid "admin.conditions.device.label"
 msgstr "Gerätetyp"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2085
+#: assets/js/dist/outerwhisper-form-builder.js:2500
 msgid "admin.conditions.options.desktop"
 msgstr "Desktop"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2086
+#: assets/js/dist/outerwhisper-form-builder.js:2501
 msgid "admin.conditions.options.mobile"
 msgstr "Mobile"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2180
+#: assets/js/dist/outerwhisper-form-builder.js:2595
 msgid "admin.conditions.title"
 msgstr "Regel-Konditionen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2188
+#: assets/js/dist/outerwhisper-form-builder.js:2603
 msgid "admin.conditions.show_on_frontpage"
 msgstr "Auf Startseite anzeigen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2189
+#: assets/js/dist/outerwhisper-form-builder.js:2604
 msgid "admin.conditions.show_on_frontpage_desc"
 msgstr "Soll dieses Formular auf der Startseite Ihrer Website erscheinen?"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2209
+#: assets/js/dist/outerwhisper-form-builder.js:2624
 msgid "admin.conditions.and_group"
 msgstr "UND-Gruppe (Alle Bedingungen müssen erfüllt sein)"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2215
+#: assets/js/dist/outerwhisper-form-builder.js:2630
 msgid "admin.conditions.connector"
 msgstr "VERKNÜPFUNG"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2219
+#: assets/js/dist/outerwhisper-form-builder.js:2634
 msgid "admin.conditions.or_group"
 msgstr "ODER-Gruppe (Mindestens eine Bedingung muss erfüllt sein)"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2225
+#: assets/js/dist/outerwhisper-form-builder.js:2640
 msgid "admin.conditions.hint.title"
 msgstr "Wieso kann ich keine weiteren Bedingungen hinzufügen?"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2227
+#: assets/js/dist/outerwhisper-form-builder.js:2642
 msgid "admin.conditions.hint.text"
 msgstr "Einige Bedingungen (wie <em>Gerätetyp</em> oder <em>Seitentyp</em>) sind <strong>einzigartig (Unique)</strong> und können nur einmal verwendet werden. Andere Bedingungen (wie <em>URL-Filter</em> oder <em>Cookie-Wert</em>) erfordern die <strong>PRO-Version</strong>. Sobald alle für dich verfügbaren Bedingungen hinzugefügt wurden, wird die Schaltfläche zum Hinzufügen deaktiviert."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2240
+#: assets/js/dist/outerwhisper-form-builder.js:2655
 msgid "admin.conditions.type.and"
 msgstr "UND"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2240
+#: assets/js/dist/outerwhisper-form-builder.js:2655
 msgid "admin.conditions.type.or"
 msgstr "ODER"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2256
-#: assets/js/dist/outerwhisper-form-builder.js:2261
+#: assets/js/dist/outerwhisper-form-builder.js:2671
+#: assets/js/dist/outerwhisper-form-builder.js:2676
 msgid "admin.conditions.empty_state"
 msgstr "Keine {type}-Bedingungen definiert. Diese Bedingungen werden ignoriert."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2277
+#: assets/js/dist/outerwhisper-form-builder.js:2692
 msgid "admin.conditions.add_button"
 msgstr "Bedingung hinzufügen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2288
+#: assets/js/dist/outerwhisper-form-builder.js:2703
 msgid "admin.conditions.add_button_disabled_title"
 msgstr "Alle verfügbaren Bedingungen wurden bereits hinzugefügt."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2432
+#: assets/js/dist/outerwhisper-form-builder.js:2847
 msgid "admin.conditions.delete_condition"
 msgstr "Bedingung entfernen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2448
+#: assets/js/dist/outerwhisper-form-builder.js:2863
 msgid "admin.warning.submit_button"
 msgstr "Achtung: Dieses Formular enthält mehrere Eingabefelder, aber keinen Absenden-Button oder Weiter-Button mit aktiviertem Step 2. Füge einen Button hinzu, damit Nutzer das Formular abschicken können."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2456
+#: assets/js/dist/outerwhisper-form-builder.js:2871
 msgid "admin.warning.step2_empty"
 msgstr "Achtung: In Schritt 1 ist Schritt 2 für mindestens ein Element aktiviert, aber in Schritt 2 wurden keine Elemente definiert. Füge Elemente zu Schritt 2 hinzu oder deaktiviere Schritt 2."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2464
+#: assets/js/dist/outerwhisper-form-builder.js:2879
 msgid "admin.warning.step2_missing_submit"
 msgstr "Achtung: Schritt 2 enthält Eingabefelder, aber keinen Absenden-Button."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2471
+#: assets/js/dist/outerwhisper-form-builder.js:2886
 msgid "admin.warning.empty_form"
 msgstr "Achtung: Das Formular enthält noch keine Elemente. Füge mindestens ein Element hinzu."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2538
-#: assets/js/dist/outerwhisper-form-builder.js:2550
+#: assets/js/dist/outerwhisper-form-builder.js:2953
+#: assets/js/dist/outerwhisper-form-builder.js:2965
 msgid "validation.error.active_warnings"
 msgstr "{count} aktive Warnungen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2707
-#: assets/js/dist/outerwhisper-form-builder.js:2718
+#: assets/js/dist/outerwhisper-form-builder.js:3122
+#: assets/js/dist/outerwhisper-form-builder.js:3133
 msgid "admin.preview.title"
 msgstr "Plugin-Livevorschau"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2722
+#: assets/js/dist/outerwhisper-form-builder.js:3137
 msgid "admin.preview.address_placeholder"
 msgstr "https://deine-website.de/blog/artikel"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2726
+#: assets/js/dist/outerwhisper-form-builder.js:3141
 msgid "admin.preview.desktop_view"
 msgstr "Desktop Ansicht"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2729
+#: assets/js/dist/outerwhisper-form-builder.js:3144
 msgid "admin.preview.mobile_view"
 msgstr "Mobile Ansicht"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2734
+#: assets/js/dist/outerwhisper-form-builder.js:3149
 msgid "admin.preview.refresh_preview"
 msgstr "Vorschau aktualisieren"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2738
+#: assets/js/dist/outerwhisper-form-builder.js:3153
 msgid "admin.preview.close_preview"
 msgstr "Vorschau schließen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2758
+#: assets/js/dist/outerwhisper-form-builder.js:3173
 msgid "admin.preview.active_mode_label"
 msgstr "Aktiver Modus:"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2760
+#: assets/js/dist/outerwhisper-form-builder.js:3175
 msgid "admin.preview.simulate_trigger"
 msgstr "Trigger simulieren"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2769
+#: assets/js/dist/outerwhisper-form-builder.js:3184
 msgid "admin.preview.modes.in_content_shortcode"
 msgstr "Shortcode"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2769
+#: assets/js/dist/outerwhisper-form-builder.js:3184
 msgid "admin.preview.modes.in_content_inline"
 msgstr "Inline"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2770
+#: assets/js/dist/outerwhisper-form-builder.js:3185
 msgid "admin.preview.modes.in_content"
 msgstr "In-Content ({type})"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2773
+#: assets/js/dist/outerwhisper-form-builder.js:3188
 msgid "admin.preview.modes.feedback_button"
 msgstr "Schwebender Feedback-Button"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2775
+#: assets/js/dist/outerwhisper-form-builder.js:3190
 msgid "admin.preview.modes.slide_in"
 msgstr "Slide-In Widget"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2777
+#: assets/js/dist/outerwhisper-form-builder.js:3192
 msgid "admin.preview.modes.overlay_modal"
 msgstr "Overlay Modal"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2785
+#: assets/js/dist/outerwhisper-form-builder.js:3200
 msgid "admin.preview.mock.logo"
 msgstr "Mein Blog"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2788
+#: assets/js/dist/outerwhisper-form-builder.js:3203
 msgid "admin.preview.mock.headline"
 msgstr "Wofür kann ich das Plugin OuterWhisper nutzen?"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2789
+#: assets/js/dist/outerwhisper-form-builder.js:3204
 msgid "admin.preview.mock.desc1"
 msgstr "Mit OuterWhisper kannst du viele verschiedene Feedback-Formulare erstellen und auf unterschiedliche Weise anzeigen lassen."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2791
+#: assets/js/dist/outerwhisper-form-builder.js:3206
 msgid "admin.preview.mock.desc2"
 msgstr "Lege unter \"Felder\" einfach ein Formular an und wähle dann unter \"Anzeige\" deinen Anzeigetype für dieses Formular aus."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2792
+#: assets/js/dist/outerwhisper-form-builder.js:3207
 msgid "admin.preview.mock.desc3"
 msgstr "Danach das Formular noch speichern und veröffentlichen und schon wird dein Formular auf deiner Seite angezeigt."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2793
+#: assets/js/dist/outerwhisper-form-builder.js:3208
 msgid "admin.preview.mock.desc4"
 msgstr "Hast du Fragen zu Einstellungen, kannst du gern einen Blick in unsere <a href=\"https://outerwhisper.de/docs/\" target=\"_blank\">Dokumentation</a> werfen oder das <a href=\"https://outerwhisper.de/support-forum/\" target=\"_blank\">Support-Forum</a> aufrufen."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2907
+#: assets/js/dist/outerwhisper-form-builder.js:3322
 msgid "admin.preview.default_footer_text"
 msgstr "Wir schätzen dein ehrliches Feedback!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3149
+#: assets/js/dist/outerwhisper-form-builder.js:3564
 msgid "admin.display.group_title_in_content"
 msgstr "Maximale Breite &amp; Höhe"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3151
+#: assets/js/dist/outerwhisper-form-builder.js:3566
 msgid "admin.display.group_title_default"
 msgstr "Ausrichtung &amp; Maße"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3166
+#: assets/js/dist/outerwhisper-form-builder.js:3581
 msgid "admin.display.tab_btn_in_content"
 msgstr "Abstände &amp; Maße"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3168
+#: assets/js/dist/outerwhisper-form-builder.js:3583
 msgid "admin.display.tab_btn_default"
 msgstr "Ausrichtung &amp; Maße"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3189
+#: assets/js/dist/outerwhisper-form-builder.js:3604
 msgid "admin.display.step_label"
 msgstr "Schritt {step}"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3958
+#: assets/js/dist/outerwhisper-form-builder.js:4373
 msgid "fields.button.submit.default_text"
 msgstr "Absenden"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3962
+#: assets/js/dist/outerwhisper-form-builder.js:4377
 msgid "fields.button.back.default_text"
 msgstr "Zurück"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3966
+#: assets/js/dist/outerwhisper-form-builder.js:4381
 msgid "fields.button.next.default_text"
 msgstr "Weiter"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4027
+#: assets/js/dist/outerwhisper-form-builder.js:4442
 msgid "admin.toast.step2_unlocked"
 msgstr "Schritt 2 für dieses Element freigeschaltet!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4123
+#: assets/js/dist/outerwhisper-form-builder.js:4538
 msgid "admin.toast.undo"
 msgstr "Aktion rückgängig gemacht"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4158
+#: assets/js/dist/outerwhisper-form-builder.js:4573
 msgid "admin.toast.redo"
 msgstr "Aktion wiederholt"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4311
+#: assets/js/dist/outerwhisper-form-builder.js:4726
 msgid "admin.toast.form_published"
 msgstr "Formular erfolgreich veröffentlicht!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4311
+#: assets/js/dist/outerwhisper-form-builder.js:4726
 msgid "admin.toast.draft_saved"
 msgstr "Entwurf erfolgreich gespeichert!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4314
+#: assets/js/dist/outerwhisper-form-builder.js:4729
 msgid "admin.toast.save_error"
 msgstr "Fehler beim Speichern: {error}"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4314
+#: assets/js/dist/outerwhisper-form-builder.js:4729
 msgid "admin.toast.unknown_error"
 msgstr "Unbekannter Fehler"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4319
+#: assets/js/dist/outerwhisper-form-builder.js:4734
 msgid "admin.toast.network_error"
 msgstr "Netzwerkfehler beim Speichern der Daten."
 
-#: assets/js/dist/outerwhisper-form-builder.js:4607
-#: assets/js/dist/outerwhisper-form-builder.js:4622
-#: assets/js/dist/outerwhisper-form-builder.js:4627
+#: assets/js/dist/outerwhisper-form-builder.js:5030
+#: assets/js/dist/outerwhisper-form-builder.js:5045
+#: assets/js/dist/outerwhisper-form-builder.js:5050
 msgid "admin.builder.element_count_plural"
 msgstr "{count} Elemente"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4622
-#: assets/js/dist/outerwhisper-form-builder.js:4627
+#: assets/js/dist/outerwhisper-form-builder.js:5045
+#: assets/js/dist/outerwhisper-form-builder.js:5050
 msgid "admin.builder.element_count_singular"
 msgstr "{count} Element"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4628
+#: assets/js/dist/outerwhisper-form-builder.js:5051
 msgid "admin.builder.active_for"
 msgstr "Aktiv für: {label}"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4630
+#: assets/js/dist/outerwhisper-form-builder.js:5053
 msgid "admin.builder.switch_recipient"
 msgstr "Empfänger wechseln"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4690
-#: assets/js/dist/outerwhisper-form-builder.js:5188
+#: assets/js/dist/outerwhisper-form-builder.js:5113
+#: assets/js/dist/outerwhisper-form-builder.js:5611
 msgid "admin.builder.move_to_step2"
 msgstr "In Schritt 2 verschieben"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4690
-#: assets/js/dist/outerwhisper-form-builder.js:5188
+#: assets/js/dist/outerwhisper-form-builder.js:5113
+#: assets/js/dist/outerwhisper-form-builder.js:5611
 msgid "admin.builder.move_to_step1"
 msgstr "In Schritt 1 verschieben"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4698
-#: assets/js/dist/outerwhisper-form-builder.js:5180
+#: assets/js/dist/outerwhisper-form-builder.js:5121
+#: assets/js/dist/outerwhisper-form-builder.js:5603
 msgid "admin.builder.duplicate_element"
 msgstr "Element duplizieren"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4706
-#: assets/js/dist/outerwhisper-form-builder.js:5199
+#: assets/js/dist/outerwhisper-form-builder.js:5129
+#: assets/js/dist/outerwhisper-form-builder.js:5622
 msgid "admin.builder.delete_element"
 msgstr "Element löschen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5011
+#: assets/js/dist/outerwhisper-form-builder.js:5434
 msgid "admin.builder.customize_colors"
 msgstr "{name}-Farben anpassen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5028
+#: assets/js/dist/outerwhisper-form-builder.js:5451
 msgid "admin.builder.accent_color"
 msgstr "Akzentfarbe"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5028
+#: assets/js/dist/outerwhisper-form-builder.js:5451
 msgid "admin.builder.background_color"
 msgstr "Hintergrundfarbe"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5039
+#: assets/js/dist/outerwhisper-form-builder.js:5462
 msgid "admin.builder.colors"
 msgstr "Farben"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5039
+#: assets/js/dist/outerwhisper-form-builder.js:5462
 msgid "admin.builder.standard_state"
 msgstr "Standard-Zustand"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5100
+#: assets/js/dist/outerwhisper-form-builder.js:5523
 msgid "admin.preview.widget_title"
 msgstr "Widget-Livevorschau"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5128
+#: assets/js/dist/outerwhisper-form-builder.js:5551
 msgid "admin.preview.form_preview_title"
 msgstr "Formular-Vorschau"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5172
+#: assets/js/dist/outerwhisper-form-builder.js:5595
 msgid "admin.builder.edit_element"
 msgstr "Element bearbeiten"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5225
+#: assets/js/dist/outerwhisper-form-builder.js:5648
 msgid "admin.toast.step2_auto_activated"
 msgstr "Schritt 2 wurde für \"{label}\" automatisch aktiviert."
 
-#: assets/js/dist/outerwhisper-form-builder.js:5229
+#: assets/js/dist/outerwhisper-form-builder.js:5652
 msgid "admin.toast.step2_requirement_error"
 msgstr "Schritt 2 benötigt mindestens ein Rating- oder Button-Element in Schritt 1 mit aktiviertem Schritt-2-Pfad."
 
-#: assets/js/dist/outerwhisper-form-builder.js:5244
+#: assets/js/dist/outerwhisper-form-builder.js:5667
 msgid "admin.toast.moved_to_step2"
 msgstr "\"{label}\" erfolgreich in Schritt 2 verschoben!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5283
+#: assets/js/dist/outerwhisper-form-builder.js:5706
 msgid "admin.toast.moved_to_step1"
 msgstr "\"{label}\" erfolgreich in Schritt 1 verschoben!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5297
+#: assets/js/dist/outerwhisper-form-builder.js:5720
 msgid "admin.builder.back_to_overview"
 msgstr "Zurück zur Übersicht"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5322
+#: assets/js/dist/outerwhisper-form-builder.js:5745
 msgid "admin.toast.deleted"
 msgstr "Element gelöscht"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5337
+#: assets/js/dist/outerwhisper-form-builder.js:5760
 msgid "admin.toast.duplicated"
 msgstr "Element dupliziert"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5355
+#: assets/js/dist/outerwhisper-form-builder.js:5778
 msgid "admin.toast.added"
 msgstr "Element \"{name}\" hinzugefügt"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5438
+#: assets/js/dist/outerwhisper-form-builder.js:5861
 msgid "admin.toast.dropped"
 msgstr "Element \"{name}\" abgelegt"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5448
+#: assets/js/dist/outerwhisper-form-builder.js:5871
 msgid "admin.toast.move_step_not_allowed"
 msgstr "Verschieben zwischen Schritten nicht erlaubt"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5522
+#: assets/js/dist/outerwhisper-form-builder.js:5946
 msgid "admin.toast.view_loaded"
 msgstr "Ansicht \"{view}\" geladen"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5948
+#: assets/js/dist/outerwhisper-form-builder.js:6359
 msgid "admin.toast.config_copied"
 msgstr "Konfiguration kopiert!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5956
+#: assets/js/dist/outerwhisper-form-builder.js:6367
 msgid "admin.toast.invalid_json"
 msgstr "Bitte gib eine gültige JSON-Konfiguration ein."
 
-#: assets/js/dist/outerwhisper-form-builder.js:5969
+#: assets/js/dist/outerwhisper-form-builder.js:6380
 msgid "admin.toast.config_loaded"
 msgstr "Konfiguration geladen!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5973
+#: assets/js/dist/outerwhisper-form-builder.js:6384
 msgid "admin.toast.import_error"
 msgstr "Fehler beim Laden/Importieren: {error}"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6000
+#: assets/js/dist/outerwhisper-form-builder.js:6411
 msgid "admin.builder.display_type_label"
 msgstr "Ausspielung für Anzeigetyp {label}"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6017
+#: assets/js/dist/outerwhisper-form-builder.js:6428
 msgid "admin.builder.targeting_tabs.in_content"
 msgstr "Automatische Platzierung (In-Content)"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6018
+#: assets/js/dist/outerwhisper-form-builder.js:6429
 msgid "admin.builder.targeting_tabs.shortcode"
 msgstr "Shortcode"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6022
+#: assets/js/dist/outerwhisper-form-builder.js:6433
 msgid "admin.builder.targeting_tabs.overlay"
 msgstr "Overlay"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6151
-#: assets/js/dist/outerwhisper-form-builder.js:6247
+#: assets/js/dist/outerwhisper-form-builder.js:6563
+#: assets/js/dist/outerwhisper-form-builder.js:6660
 msgid "admin.toast.status_paused"
 msgstr "Pausiert"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6154
-#: assets/js/dist/outerwhisper-form-builder.js:6248
+#: assets/js/dist/outerwhisper-form-builder.js:6566
+#: assets/js/dist/outerwhisper-form-builder.js:6661
 msgid "admin.toast.status_live"
 msgstr "Live"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6157
-#: assets/js/dist/outerwhisper-form-builder.js:6249
+#: assets/js/dist/outerwhisper-form-builder.js:6569
+#: assets/js/dist/outerwhisper-form-builder.js:6662
 msgid "admin.toast.status_admin_only"
 msgstr "Admin-Only"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6250
+#: assets/js/dist/outerwhisper-form-builder.js:6663
 msgid "admin.toast.status_changed"
 msgstr "Formularstatus auf \"{status}\" geändert"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6277
+#: assets/js/dist/outerwhisper-form-builder.js:6690
 msgid "admin.builder.leave_editor_confirm"
 msgstr "Möchtest du den Editor wirklich verlassen?"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6291
+#: assets/js/dist/outerwhisper-form-builder.js:6704
 msgid "admin.toast.split_preview_reset"
 msgstr "Split-Vorschautest zurückgesetzt!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6304
-#: assets/js/dist/outerwhisper-form-builder.js:6313
+#: assets/js/dist/outerwhisper-form-builder.js:6717
+#: assets/js/dist/outerwhisper-form-builder.js:6726
 msgid "admin.toast.activate_step2_first"
 msgstr "Aktiviere zuerst 'Schritt 2' in den Feldoptionen!"
 
-#: assets/js/dist/outerwhisper-form-frontend.js:2556
+#: assets/js/dist/outerwhisper-form-frontend.js:2565
 msgid "widget.feedback_button.hide_button"
 msgstr "Feedback-Button für eine Weile ausblenden"
 
-#: assets/js/dist/outerwhisper-form-frontend.js:2621
+#: assets/js/dist/outerwhisper-form-frontend.js:2630
 msgid "widget.status_completed"
 msgstr "Abgeschlossen"
 
-#: assets/js/dist/outerwhisper-form-frontend.js:2623
+#: assets/js/dist/outerwhisper-form-frontend.js:2632
 msgid "widget.step_indicator_full"
 msgstr "Schritt {step} von {total}"
 
-#: assets/js/dist/outerwhisper-form-frontend.js:2911
+#: assets/js/dist/outerwhisper-form-frontend.js:2920
 msgid "validation.error.invalid"
 msgstr "Der angegebene Wert ist ungültig."
 
-#: assets/js/dist/outerwhisper-form-frontend.js:2911
+#: assets/js/dist/outerwhisper-form-frontend.js:2920
 msgid "validation.error.required"
 msgstr "Dieses Feld ist ein Pflichtfeld."
 
-#: assets/js/dist/outerwhisper-form-frontend.js:2966
-#: assets/js/dist/outerwhisper-form-frontend.js:3036
+#: assets/js/dist/outerwhisper-form-frontend.js:2975
+#: assets/js/dist/outerwhisper-form-frontend.js:3045
 msgid "widget.step_indicator"
 msgstr "Schritt {step} / {total}"
 
-#: assets/js/dist/outerwhisper-form-frontend.js:2994
+#: assets/js/dist/outerwhisper-form-frontend.js:3003
 msgid "widget.status_confirmed"
 msgstr "Bestätigt"
 
-#: assets/js/dist/outerwhisper-form-frontend.js:3021
+#: assets/js/dist/outerwhisper-form-frontend.js:3030
 msgid "admin.builder.simulation_redirect_msg"
 msgstr "[Simulation] Weiterleitung erfolgt zu:"
 
-#: assets/js/dist/outerwhisper-form-frontend.js:3036
+#: assets/js/dist/outerwhisper-form-frontend.js:3045
 msgid "widget.step_single"
 msgstr "Schritt {step}"
 
-#: assets/js/dist/outerwhisper-form-frontend.js:3067
+#: assets/js/dist/outerwhisper-form-frontend.js:3076
 msgid "widget.no_elements"
 msgstr "Keine Elemente ausgewählt."
 
-#: assets/js/dist/outerwhisper-form-frontend.js:3141
+#: assets/js/dist/outerwhisper-form-frontend.js:3150
 msgid "confirmation.message.redirecting"
 msgstr "Du wirst in {seconds} Sekunden weitergeleitet..."
 
-#: assets/js/dist/outerwhisper-form-frontend.js:3144
+#: assets/js/dist/outerwhisper-form-frontend.js:3153
 msgid "confirmation.message.target"
 msgstr "Ziel:"
