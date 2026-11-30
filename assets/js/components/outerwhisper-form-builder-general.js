@@ -72,7 +72,8 @@ export function initFormBuilderGeneral(ctx = {}) {
                 .map(item => ({
                     id: String(item.id),
                     title: String(item.title || item.name || __('admin.builder.general.translations.form_fallback', { id: item.id })),
-                    language: item.language ? String(item.language) : null
+                    language: item.language ? String(item.language) : null,
+                    displaySubTypeName: item.displaySubTypeName ? String(item.displaySubTypeName) : null,
                 }));
         }
         if (typeof rawData === "object") {
@@ -81,13 +82,15 @@ export function initFormBuilderGeneral(ctx = {}) {
                     return {
                         id: String(val.id ?? id),
                         title: String(val.title || val.name || __('admin.builder.general.translations.form_fallback', { id })),
-                        language: val.language ? String(val.language) : null
+                        language: val.language ? String(val.language) : null,
+                        displaySubTypeName: val.displaySubTypeName ? String(val.displaySubTypeName) : null,
                     };
                 }
                 return {
                     id: String(id),
                     title: String(val || __('admin.builder.general.translations.form_fallback', { id })),
-                    language: null
+                    language: null,
+                    displaySubTypeName: null,
                 };
             });
         }
@@ -287,17 +290,24 @@ export function initFormBuilderGeneral(ctx = {}) {
         elTranslationsWrapper.style.display = "block";
         elTranslationsList.innerHTML = "";
 
+        const formMap = new Map((cachedForms || []).map(f => [String(f.id), f]));
+
         const currentTitle = (main.title && main.title.trim()) ? main.title.trim() : __('admin.builder.general.translations.current_form');
         const currentId = getCurrentFormId();
+        const currentResolved = formMap.get(currentId);
+        let currentSubtitle = __('admin.builder.general.translations.current_form_meta', { id: currentId });
+        if (currentResolved && currentResolved.displaySubTypeName) {
+            currentSubtitle += ` · ${currentResolved.displaySubTypeName}`;
+        }
+
         elTranslationsList.appendChild(createTranslationRow({
             langCode: currentLang,
             title: currentTitle,
-            subtitle: __('admin.builder.general.translations.current_form_meta', { id: currentId }),
+            subtitle: currentSubtitle,
             isCurrent: true
         }));
 
         const translations = main.translations || {};
-        const formMap = new Map((cachedForms || []).map(f => [String(f.id), f]));
 
         Object.entries(translations).forEach(([langKey, linkedId]) => {
             if (langKey === currentLang || linkedId === undefined || linkedId === null || linkedId === "") return;
@@ -309,6 +319,9 @@ export function initFormBuilderGeneral(ctx = {}) {
 
             let titleText = resolvedForm ? resolvedForm.title : __('admin.builder.general.translations.form_fallback', { id: idStr });
             let metaText = __('admin.builder.general.translations.translation_meta', { id: idStr });
+            if (resolvedForm && resolvedForm.displaySubTypeName) {
+                metaText += ` · ${resolvedForm.displaySubTypeName}`;
+            }
 
             if (isFetchingForms && cachedForms === null) {
                 titleText = __('admin.builder.general.translations.loading_form_id', { id: idStr });

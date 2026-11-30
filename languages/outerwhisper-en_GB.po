@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-09-18T09:20:05+02:00\n"
-"PO-Revision-Date: 2026-11-29T10:14:49+00:00\n"
+"PO-Revision-Date: 2026-11-30T10:10:46+00:00\n"
 "Language: en_GB\n"
 "X-Generator: Poedit 3.9\n"
 
@@ -67,8 +67,8 @@ msgstr "About OuterWhisper"
 #: includes/Admin.php:322
 #: includes/Admin.php:348
 #: includes/Admin.php:366
-#: includes/Admin.php:400
-#: includes/Admin.php:439
+#: includes/Admin.php:417
+#: includes/Admin.php:456
 msgid "Permission denied"
 msgstr ""
 
@@ -115,15 +115,15 @@ msgstr ""
 msgid "Failed to update feedback status"
 msgstr ""
 
-#: includes/Admin.php:444
+#: includes/Admin.php:461
 msgid "ID missing"
 msgstr ""
 
-#: includes/Admin.php:450
+#: includes/Admin.php:467
 msgid "Feedback not found"
 msgstr ""
 
-#: includes/Admin.php:490
+#: includes/Admin.php:507
 msgid "admin.notice.thank_you"
 msgstr "Thank you for using %s."
 
@@ -232,8 +232,8 @@ msgstr "Learn more about updating PHP"
 #: includes/Helper/ConfigHelper.php:289
 #: includes/Helper/ConfigHelper.php:323
 #: templates/frontend/outerwhisper-form-footer.php:39
-#: assets/js/dist/outerwhisper-form-builder.js:4836
-#: assets/js/dist/outerwhisper-form-builder.js:4853
+#: assets/js/dist/outerwhisper-form-builder.js:4847
+#: assets/js/dist/outerwhisper-form-builder.js:4864
 #: assets/js/dist/outerwhisper-form-frontend.js:2481
 #: assets/js/dist/outerwhisper-form-frontend.js:2554
 msgid "admin.frontend.default_footer_text"
@@ -328,8 +328,8 @@ msgstr "Radio Button"
 #: templates/admin/form-builder/fields.php:84
 #: assets/js/dist/outerwhisper-form-builder.js:1538
 #: assets/js/dist/outerwhisper-form-builder.js:1586
-#: assets/js/dist/outerwhisper-form-builder.js:5268
-#: assets/js/dist/outerwhisper-form-builder.js:5271
+#: assets/js/dist/outerwhisper-form-builder.js:5279
+#: assets/js/dist/outerwhisper-form-builder.js:5282
 #: assets/js/dist/outerwhisper-form-frontend.js:1686
 #: assets/js/dist/outerwhisper-form-frontend.js:1734
 msgid "fields.name.name"
@@ -628,12 +628,12 @@ msgid "admin.template4.step1.headline.label"
 msgstr "Article rating"
 
 #: includes/Helper/ConfigHelper.php:794
-#: assets/js/dist/outerwhisper-form-builder.js:2474
+#: assets/js/dist/outerwhisper-form-builder.js:2485
 msgid "admin.conditions.options.posts"
 msgstr "Posts"
 
 #: includes/Helper/ConfigHelper.php:797
-#: assets/js/dist/outerwhisper-form-builder.js:2473
+#: assets/js/dist/outerwhisper-form-builder.js:2484
 msgid "admin.conditions.options.pages"
 msgstr "Pages"
 
@@ -1852,10 +1852,10 @@ msgstr "Placeholder"
 #: assets/js/dist/outerwhisper-form-builder.js:1541
 #: assets/js/dist/outerwhisper-form-builder.js:1546
 #: assets/js/dist/outerwhisper-form-builder.js:1584
-#: assets/js/dist/outerwhisper-form-builder.js:5278
-#: assets/js/dist/outerwhisper-form-builder.js:5284
-#: assets/js/dist/outerwhisper-form-builder.js:5292
-#: assets/js/dist/outerwhisper-form-builder.js:5301
+#: assets/js/dist/outerwhisper-form-builder.js:5289
+#: assets/js/dist/outerwhisper-form-builder.js:5295
+#: assets/js/dist/outerwhisper-form-builder.js:5303
+#: assets/js/dist/outerwhisper-form-builder.js:5312
 #: assets/js/dist/outerwhisper-form-frontend.js:1689
 #: assets/js/dist/outerwhisper-form-frontend.js:1694
 #: assets/js/dist/outerwhisper-form-frontend.js:1732
@@ -1865,8 +1865,8 @@ msgstr "First name"
 #: templates/admin/form-builder/fields.php:289
 #: assets/js/dist/outerwhisper-form-builder.js:1547
 #: assets/js/dist/outerwhisper-form-builder.js:1590
-#: assets/js/dist/outerwhisper-form-builder.js:5295
-#: assets/js/dist/outerwhisper-form-builder.js:5302
+#: assets/js/dist/outerwhisper-form-builder.js:5306
+#: assets/js/dist/outerwhisper-form-builder.js:5313
 #: assets/js/dist/outerwhisper-form-frontend.js:1695
 #: assets/js/dist/outerwhisper-form-frontend.js:1738
 msgid "fields.name.middle_name"
@@ -1876,10 +1876,10 @@ msgstr "Middle name"
 #: assets/js/dist/outerwhisper-form-builder.js:1542
 #: assets/js/dist/outerwhisper-form-builder.js:1548
 #: assets/js/dist/outerwhisper-form-builder.js:1593
-#: assets/js/dist/outerwhisper-form-builder.js:5281
-#: assets/js/dist/outerwhisper-form-builder.js:5285
-#: assets/js/dist/outerwhisper-form-builder.js:5298
-#: assets/js/dist/outerwhisper-form-builder.js:5303
+#: assets/js/dist/outerwhisper-form-builder.js:5292
+#: assets/js/dist/outerwhisper-form-builder.js:5296
+#: assets/js/dist/outerwhisper-form-builder.js:5309
+#: assets/js/dist/outerwhisper-form-builder.js:5314
 #: assets/js/dist/outerwhisper-form-frontend.js:1690
 #: assets/js/dist/outerwhisper-form-frontend.js:1696
 #: assets/js/dist/outerwhisper-form-frontend.js:1741
@@ -2150,7 +2150,7 @@ msgstr "Dutch"
 
 #: templates/admin/form-builder/general.php:42
 msgid "admin.builder.general.form_language.description"
-msgstr "Determine the language version in which this form should be displayed on your website. If the page language does not match, a corresponding linked form will be displayed instead."
+msgstr "Determine the language version in which this form should be displayed on your website. If the page language does not match, a corresponding linked form with the same type will be displayed instead."
 
 #: templates/admin/form-builder/general.php:49
 msgid "admin.builder.general.translations.all_hint"
@@ -2177,7 +2177,7 @@ msgid "admin.builder.general.translations.picker.select_form"
 msgstr "Select form"
 
 #: templates/admin/form-builder/general.php:74
-#: assets/js/dist/outerwhisper-form-builder.js:2220
+#: assets/js/dist/outerwhisper-form-builder.js:2223
 msgid "admin.builder.general.translations.picker.empty"
 msgstr "No further linkable forms found."
 
@@ -3232,7 +3232,7 @@ msgstr "Score"
 
 #: assets/js/dist/outerwhisper-admin.js:632
 #: assets/js/dist/outerwhisper-form-builder.js:942
-#: assets/js/dist/outerwhisper-form-builder.js:4765
+#: assets/js/dist/outerwhisper-form-builder.js:4776
 #: assets/js/dist/outerwhisper-form-frontend.js:1090
 msgid "fields.unnamed"
 msgstr "Unnamed"
@@ -3407,480 +3407,480 @@ msgid "admin.toast.template_loaded"
 msgstr "Template \"{title}\" loaded!"
 
 #: assets/js/dist/outerwhisper-form-builder.js:2125
-#: assets/js/dist/outerwhisper-form-builder.js:2134
-#: assets/js/dist/outerwhisper-form-builder.js:2140
-#: assets/js/dist/outerwhisper-form-builder.js:2324
+#: assets/js/dist/outerwhisper-form-builder.js:2135
+#: assets/js/dist/outerwhisper-form-builder.js:2142
+#: assets/js/dist/outerwhisper-form-builder.js:2332
 msgid "admin.builder.general.translations.form_fallback"
 msgstr "Form #{id}"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2220
+#: assets/js/dist/outerwhisper-form-builder.js:2223
 msgid "admin.builder.general.translations.loading_forms"
 msgstr "Loading forms..."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2245
+#: assets/js/dist/outerwhisper-form-builder.js:2248
 msgid "admin.builder.general.translations.all_linked"
 msgstr "All languages already linked"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2287
+#: assets/js/dist/outerwhisper-form-builder.js:2290
 msgid "admin.builder.general.translations.unlink"
 msgstr "Unlink translation"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2288
+#: assets/js/dist/outerwhisper-form-builder.js:2291
 msgid "admin.builder.general.translations.unlink_aria"
 msgstr "Unlink translation for {lang}"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2308
+#: assets/js/dist/outerwhisper-form-builder.js:2312
 msgid "admin.builder.general.translations.current_form"
 msgstr "Current form"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2313
+#: assets/js/dist/outerwhisper-form-builder.js:2315
 msgid "admin.builder.general.translations.current_form_meta"
 msgstr "ID: {id} · Current form"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2325
+#: assets/js/dist/outerwhisper-form-builder.js:2333
 msgid "admin.builder.general.translations.translation_meta"
 msgstr "ID: {id} · Translation"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2327
+#: assets/js/dist/outerwhisper-form-builder.js:2338
 msgid "admin.builder.general.translations.loading_form_id"
 msgstr "Loading... (ID: {id})"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2329
+#: assets/js/dist/outerwhisper-form-builder.js:2340
 msgid "admin.builder.general.translations.form_not_found"
 msgstr "Form not found"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2330
+#: assets/js/dist/outerwhisper-form-builder.js:2341
 msgid "admin.builder.general.translations.orphaned_meta"
 msgstr "ID: {id} · Orphaned link"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2446
+#: assets/js/dist/outerwhisper-form-builder.js:2457
 msgid "admin.builder.general.translations.toast_linked"
 msgstr "Translation ({lang}) linked."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2479
+#: assets/js/dist/outerwhisper-form-builder.js:2490
 msgid "admin.conditions.page_type.label"
 msgstr "Page type"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2484
-#: assets/js/dist/outerwhisper-form-builder.js:2496
+#: assets/js/dist/outerwhisper-form-builder.js:2495
+#: assets/js/dist/outerwhisper-form-builder.js:2507
 msgid "admin.conditions.operators.in"
 msgstr "is one of"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2491
+#: assets/js/dist/outerwhisper-form-builder.js:2502
 msgid "admin.conditions.device.label"
 msgstr "Device type"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2500
+#: assets/js/dist/outerwhisper-form-builder.js:2511
 msgid "admin.conditions.options.desktop"
 msgstr "Desktop"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2501
+#: assets/js/dist/outerwhisper-form-builder.js:2512
 msgid "admin.conditions.options.mobile"
 msgstr "Mobile"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2595
+#: assets/js/dist/outerwhisper-form-builder.js:2606
 msgid "admin.conditions.title"
 msgstr "Rule conditions"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2603
+#: assets/js/dist/outerwhisper-form-builder.js:2614
 msgid "admin.conditions.show_on_frontpage"
 msgstr "Show on front page"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2604
+#: assets/js/dist/outerwhisper-form-builder.js:2615
 msgid "admin.conditions.show_on_frontpage_desc"
 msgstr "Should this form appear on your website's front page?"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2624
+#: assets/js/dist/outerwhisper-form-builder.js:2635
 msgid "admin.conditions.and_group"
 msgstr "AND group (All conditions must be met)"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2630
+#: assets/js/dist/outerwhisper-form-builder.js:2641
 msgid "admin.conditions.connector"
 msgstr "CONNECTOR"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2634
+#: assets/js/dist/outerwhisper-form-builder.js:2645
 msgid "admin.conditions.or_group"
 msgstr "OR group (At least one condition must be met)"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2640
+#: assets/js/dist/outerwhisper-form-builder.js:2651
 msgid "admin.conditions.hint.title"
 msgstr "Why can't I add any more conditions?"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2642
+#: assets/js/dist/outerwhisper-form-builder.js:2653
 msgid "admin.conditions.hint.text"
 msgstr "Some conditions (like <em>Device type</em> or <em>Page type</em>) are <strong>unique</strong> and can only be used once. Other conditions (like <em>URL filter</em> or <em>Cookie value</em>) require the <strong>PRO version</strong>. Once all conditions available to you have been added, the add button will be disabled."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2655
+#: assets/js/dist/outerwhisper-form-builder.js:2666
 msgid "admin.conditions.type.and"
 msgstr "AND"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2655
+#: assets/js/dist/outerwhisper-form-builder.js:2666
 msgid "admin.conditions.type.or"
 msgstr "OR"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2671
-#: assets/js/dist/outerwhisper-form-builder.js:2676
+#: assets/js/dist/outerwhisper-form-builder.js:2682
+#: assets/js/dist/outerwhisper-form-builder.js:2687
 msgid "admin.conditions.empty_state"
 msgstr "No {type} conditions defined. These conditions will be ignored."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2692
+#: assets/js/dist/outerwhisper-form-builder.js:2703
 msgid "admin.conditions.add_button"
 msgstr "Add condition"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2703
+#: assets/js/dist/outerwhisper-form-builder.js:2714
 msgid "admin.conditions.add_button_disabled_title"
 msgstr "All available conditions have already been added."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2847
+#: assets/js/dist/outerwhisper-form-builder.js:2858
 msgid "admin.conditions.delete_condition"
 msgstr "Remove condition"
 
-#: assets/js/dist/outerwhisper-form-builder.js:2863
+#: assets/js/dist/outerwhisper-form-builder.js:2874
 msgid "admin.warning.submit_button"
 msgstr "Warning: This form contains multiple input fields, but no submit button or next button with activated step 2. Add a button so users can submit the form."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2871
+#: assets/js/dist/outerwhisper-form-builder.js:2882
 msgid "admin.warning.step2_empty"
 msgstr "Warning: Step 2 is enabled for at least one element in Step 1, but no elements were defined in Step 2. Add elements to Step 2 or disable Step 2."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2879
+#: assets/js/dist/outerwhisper-form-builder.js:2890
 msgid "admin.warning.step2_missing_submit"
 msgstr "Attention: Step 2 contains input fields, but no submit button."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2886
+#: assets/js/dist/outerwhisper-form-builder.js:2897
 msgid "admin.warning.empty_form"
 msgstr "Warning: The form does not contain any elements yet. Add at least one element."
 
-#: assets/js/dist/outerwhisper-form-builder.js:2953
-#: assets/js/dist/outerwhisper-form-builder.js:2965
+#: assets/js/dist/outerwhisper-form-builder.js:2964
+#: assets/js/dist/outerwhisper-form-builder.js:2976
 msgid "validation.error.active_warnings"
 msgstr "{count} active warnings"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3122
 #: assets/js/dist/outerwhisper-form-builder.js:3133
+#: assets/js/dist/outerwhisper-form-builder.js:3144
 msgid "admin.preview.title"
 msgstr "Plugin live preview"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3137
+#: assets/js/dist/outerwhisper-form-builder.js:3148
 msgid "admin.preview.address_placeholder"
 msgstr "https://your-website.com/blog/article"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3141
+#: assets/js/dist/outerwhisper-form-builder.js:3152
 msgid "admin.preview.desktop_view"
 msgstr "Desktop view"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3144
+#: assets/js/dist/outerwhisper-form-builder.js:3155
 msgid "admin.preview.mobile_view"
 msgstr "Mobile view"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3149
+#: assets/js/dist/outerwhisper-form-builder.js:3160
 msgid "admin.preview.refresh_preview"
 msgstr "Refresh preview"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3153
+#: assets/js/dist/outerwhisper-form-builder.js:3164
 msgid "admin.preview.close_preview"
 msgstr "Close preview"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3173
+#: assets/js/dist/outerwhisper-form-builder.js:3184
 msgid "admin.preview.active_mode_label"
 msgstr "Active mode:"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3175
+#: assets/js/dist/outerwhisper-form-builder.js:3186
 msgid "admin.preview.simulate_trigger"
 msgstr "Simulate trigger"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3184
+#: assets/js/dist/outerwhisper-form-builder.js:3195
 msgid "admin.preview.modes.in_content_shortcode"
 msgstr "Shortcode"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3184
+#: assets/js/dist/outerwhisper-form-builder.js:3195
 msgid "admin.preview.modes.in_content_inline"
 msgstr "Inline"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3185
+#: assets/js/dist/outerwhisper-form-builder.js:3196
 msgid "admin.preview.modes.in_content"
 msgstr "In-content ({type})"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3188
+#: assets/js/dist/outerwhisper-form-builder.js:3199
 msgid "admin.preview.modes.feedback_button"
 msgstr "Floating feedback button"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3190
+#: assets/js/dist/outerwhisper-form-builder.js:3201
 msgid "admin.preview.modes.slide_in"
 msgstr "Slide-in widget"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3192
+#: assets/js/dist/outerwhisper-form-builder.js:3203
 msgid "admin.preview.modes.overlay_modal"
 msgstr "Overlay modal"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3200
+#: assets/js/dist/outerwhisper-form-builder.js:3211
 msgid "admin.preview.mock.logo"
 msgstr "My blog"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3203
+#: assets/js/dist/outerwhisper-form-builder.js:3214
 msgid "admin.preview.mock.headline"
 msgstr "What can I use the OuterWhisper plugin for?"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3204
+#: assets/js/dist/outerwhisper-form-builder.js:3215
 msgid "admin.preview.mock.desc1"
 msgstr "With OuterWhisper, you can create many different feedback forms and display them in various ways."
 
-#: assets/js/dist/outerwhisper-form-builder.js:3206
+#: assets/js/dist/outerwhisper-form-builder.js:3217
 msgid "admin.preview.mock.desc2"
 msgstr "Simply create a form under \"Fields\" and then select your display type for this form under \"Display\"."
 
-#: assets/js/dist/outerwhisper-form-builder.js:3207
+#: assets/js/dist/outerwhisper-form-builder.js:3218
 msgid "admin.preview.mock.desc3"
 msgstr "Then save and publish the form, and your form will be displayed on your site."
 
-#: assets/js/dist/outerwhisper-form-builder.js:3208
+#: assets/js/dist/outerwhisper-form-builder.js:3219
 msgid "admin.preview.mock.desc4"
 msgstr "If you have questions about settings, feel free to take a look at our <a href=\"https://outerwhisper.de/docs/\" target=\"_blank\">documentation</a> or visit the <a href=\"https://outerwhisper.de/support-forum/\" target=\"_blank\">support-forum</a>."
 
-#: assets/js/dist/outerwhisper-form-builder.js:3322
+#: assets/js/dist/outerwhisper-form-builder.js:3333
 msgid "admin.preview.default_footer_text"
 msgstr "We appreciate your honest feedback!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3564
+#: assets/js/dist/outerwhisper-form-builder.js:3575
 msgid "admin.display.group_title_in_content"
 msgstr "Maximum width &amp; height"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3566
+#: assets/js/dist/outerwhisper-form-builder.js:3577
 msgid "admin.display.group_title_default"
 msgstr "Alignment &amp; dimensions"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3581
+#: assets/js/dist/outerwhisper-form-builder.js:3592
 msgid "admin.display.tab_btn_in_content"
 msgstr "Spacing &amp; dimensions"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3583
+#: assets/js/dist/outerwhisper-form-builder.js:3594
 msgid "admin.display.tab_btn_default"
 msgstr "Alignment &amp; dimensions"
 
-#: assets/js/dist/outerwhisper-form-builder.js:3604
+#: assets/js/dist/outerwhisper-form-builder.js:3615
 msgid "admin.display.step_label"
 msgstr "Step {step}"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4373
+#: assets/js/dist/outerwhisper-form-builder.js:4384
 msgid "fields.button.submit.default_text"
 msgstr "Submit"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4377
+#: assets/js/dist/outerwhisper-form-builder.js:4388
 msgid "fields.button.back.default_text"
 msgstr "Back"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4381
+#: assets/js/dist/outerwhisper-form-builder.js:4392
 msgid "fields.button.next.default_text"
 msgstr "Next"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4442
+#: assets/js/dist/outerwhisper-form-builder.js:4453
 msgid "admin.toast.step2_unlocked"
 msgstr "Step 2 unlocked for this element!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4538
+#: assets/js/dist/outerwhisper-form-builder.js:4549
 msgid "admin.toast.undo"
 msgstr "Action undone"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4573
+#: assets/js/dist/outerwhisper-form-builder.js:4584
 msgid "admin.toast.redo"
 msgstr "Action redone"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4726
+#: assets/js/dist/outerwhisper-form-builder.js:4737
 msgid "admin.toast.form_published"
 msgstr "Form published successfully!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4726
+#: assets/js/dist/outerwhisper-form-builder.js:4737
 msgid "admin.toast.draft_saved"
 msgstr "Draft saved successfully!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4729
+#: assets/js/dist/outerwhisper-form-builder.js:4740
 msgid "admin.toast.save_error"
 msgstr "Error saving: {error}"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4729
+#: assets/js/dist/outerwhisper-form-builder.js:4740
 msgid "admin.toast.unknown_error"
 msgstr "Unknown error"
 
-#: assets/js/dist/outerwhisper-form-builder.js:4734
+#: assets/js/dist/outerwhisper-form-builder.js:4745
 msgid "admin.toast.network_error"
 msgstr "Network error saving data."
 
-#: assets/js/dist/outerwhisper-form-builder.js:5030
-#: assets/js/dist/outerwhisper-form-builder.js:5045
-#: assets/js/dist/outerwhisper-form-builder.js:5050
+#: assets/js/dist/outerwhisper-form-builder.js:5041
+#: assets/js/dist/outerwhisper-form-builder.js:5056
+#: assets/js/dist/outerwhisper-form-builder.js:5061
 msgid "admin.builder.element_count_plural"
 msgstr "{count} elements"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5045
-#: assets/js/dist/outerwhisper-form-builder.js:5050
+#: assets/js/dist/outerwhisper-form-builder.js:5056
+#: assets/js/dist/outerwhisper-form-builder.js:5061
 msgid "admin.builder.element_count_singular"
 msgstr "{count} element"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5051
+#: assets/js/dist/outerwhisper-form-builder.js:5062
 msgid "admin.builder.active_for"
 msgstr "Active for: {label}"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5053
+#: assets/js/dist/outerwhisper-form-builder.js:5064
 msgid "admin.builder.switch_recipient"
 msgstr "Switch recipient"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5113
-#: assets/js/dist/outerwhisper-form-builder.js:5611
+#: assets/js/dist/outerwhisper-form-builder.js:5124
+#: assets/js/dist/outerwhisper-form-builder.js:5622
 msgid "admin.builder.move_to_step2"
 msgstr "Move to step 2"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5113
-#: assets/js/dist/outerwhisper-form-builder.js:5611
+#: assets/js/dist/outerwhisper-form-builder.js:5124
+#: assets/js/dist/outerwhisper-form-builder.js:5622
 msgid "admin.builder.move_to_step1"
 msgstr "Move to step 1"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5121
-#: assets/js/dist/outerwhisper-form-builder.js:5603
+#: assets/js/dist/outerwhisper-form-builder.js:5132
+#: assets/js/dist/outerwhisper-form-builder.js:5614
 msgid "admin.builder.duplicate_element"
 msgstr "Duplicate element"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5129
-#: assets/js/dist/outerwhisper-form-builder.js:5622
+#: assets/js/dist/outerwhisper-form-builder.js:5140
+#: assets/js/dist/outerwhisper-form-builder.js:5633
 msgid "admin.builder.delete_element"
 msgstr "Delete element"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5434
+#: assets/js/dist/outerwhisper-form-builder.js:5445
 msgid "admin.builder.customize_colors"
 msgstr "Customise {name} colours"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5451
+#: assets/js/dist/outerwhisper-form-builder.js:5462
 msgid "admin.builder.accent_color"
 msgstr "Accent color"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5451
+#: assets/js/dist/outerwhisper-form-builder.js:5462
 msgid "admin.builder.background_color"
 msgstr "Background color"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5462
+#: assets/js/dist/outerwhisper-form-builder.js:5473
 msgid "admin.builder.colors"
 msgstr "Colors"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5462
+#: assets/js/dist/outerwhisper-form-builder.js:5473
 msgid "admin.builder.standard_state"
 msgstr "Standard state"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5523
+#: assets/js/dist/outerwhisper-form-builder.js:5534
 msgid "admin.preview.widget_title"
 msgstr "Widget live preview"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5551
+#: assets/js/dist/outerwhisper-form-builder.js:5562
 msgid "admin.preview.form_preview_title"
 msgstr "Form preview"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5595
+#: assets/js/dist/outerwhisper-form-builder.js:5606
 msgid "admin.builder.edit_element"
 msgstr "Edit element"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5648
+#: assets/js/dist/outerwhisper-form-builder.js:5659
 msgid "admin.toast.step2_auto_activated"
 msgstr "Step 2 was automatically activated for \"{label}\"."
 
-#: assets/js/dist/outerwhisper-form-builder.js:5652
+#: assets/js/dist/outerwhisper-form-builder.js:5663
 msgid "admin.toast.step2_requirement_error"
 msgstr "Step 2 requires at least one rating or button element in Step 1 with an activated step 2 path."
 
-#: assets/js/dist/outerwhisper-form-builder.js:5667
+#: assets/js/dist/outerwhisper-form-builder.js:5678
 msgid "admin.toast.moved_to_step2"
 msgstr "\"{label}\" successfully moved to Step 2!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5706
+#: assets/js/dist/outerwhisper-form-builder.js:5717
 msgid "admin.toast.moved_to_step1"
 msgstr "\"{label}\" successfully moved to Step 1!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5720
+#: assets/js/dist/outerwhisper-form-builder.js:5731
 msgid "admin.builder.back_to_overview"
 msgstr "Back to overview"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5745
+#: assets/js/dist/outerwhisper-form-builder.js:5756
 msgid "admin.toast.deleted"
 msgstr "Element deleted"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5760
+#: assets/js/dist/outerwhisper-form-builder.js:5771
 msgid "admin.toast.duplicated"
 msgstr "Element duplicated"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5778
+#: assets/js/dist/outerwhisper-form-builder.js:5789
 msgid "admin.toast.added"
 msgstr "Element \"{name}\" added"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5861
+#: assets/js/dist/outerwhisper-form-builder.js:5872
 msgid "admin.toast.dropped"
 msgstr "Element \"{name}\" dropped"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5871
+#: assets/js/dist/outerwhisper-form-builder.js:5882
 msgid "admin.toast.move_step_not_allowed"
 msgstr "Moving between steps is not allowed"
 
-#: assets/js/dist/outerwhisper-form-builder.js:5946
+#: assets/js/dist/outerwhisper-form-builder.js:5957
 msgid "admin.toast.view_loaded"
 msgstr "View \"{view}\" loaded"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6359
+#: assets/js/dist/outerwhisper-form-builder.js:6370
 msgid "admin.toast.config_copied"
 msgstr "Configuration copied!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6367
+#: assets/js/dist/outerwhisper-form-builder.js:6378
 msgid "admin.toast.invalid_json"
 msgstr "Please enter a valid JSON configuration."
 
-#: assets/js/dist/outerwhisper-form-builder.js:6380
+#: assets/js/dist/outerwhisper-form-builder.js:6391
 msgid "admin.toast.config_loaded"
 msgstr "Configuration loaded!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6384
+#: assets/js/dist/outerwhisper-form-builder.js:6395
 msgid "admin.toast.import_error"
 msgstr "Error loading/importing: {error}"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6411
+#: assets/js/dist/outerwhisper-form-builder.js:6422
 msgid "admin.builder.display_type_label"
 msgstr "Display for display type {label}"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6428
+#: assets/js/dist/outerwhisper-form-builder.js:6439
 msgid "admin.builder.targeting_tabs.in_content"
 msgstr "Automatic placement (In-content)"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6429
+#: assets/js/dist/outerwhisper-form-builder.js:6440
 msgid "admin.builder.targeting_tabs.shortcode"
 msgstr "Shortcode"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6433
+#: assets/js/dist/outerwhisper-form-builder.js:6444
 msgid "admin.builder.targeting_tabs.overlay"
 msgstr "Overlay"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6563
-#: assets/js/dist/outerwhisper-form-builder.js:6660
+#: assets/js/dist/outerwhisper-form-builder.js:6574
+#: assets/js/dist/outerwhisper-form-builder.js:6671
 msgid "admin.toast.status_paused"
 msgstr "Paused"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6566
-#: assets/js/dist/outerwhisper-form-builder.js:6661
+#: assets/js/dist/outerwhisper-form-builder.js:6577
+#: assets/js/dist/outerwhisper-form-builder.js:6672
 msgid "admin.toast.status_live"
 msgstr "Live"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6569
-#: assets/js/dist/outerwhisper-form-builder.js:6662
+#: assets/js/dist/outerwhisper-form-builder.js:6580
+#: assets/js/dist/outerwhisper-form-builder.js:6673
 msgid "admin.toast.status_admin_only"
 msgstr "Admin-only"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6663
+#: assets/js/dist/outerwhisper-form-builder.js:6674
 msgid "admin.toast.status_changed"
 msgstr "Form status changed to \"{status}\""
 
-#: assets/js/dist/outerwhisper-form-builder.js:6690
+#: assets/js/dist/outerwhisper-form-builder.js:6701
 msgid "admin.builder.leave_editor_confirm"
 msgstr "Do you really want to leave the editor?"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6704
+#: assets/js/dist/outerwhisper-form-builder.js:6715
 msgid "admin.toast.split_preview_reset"
 msgstr "Split preview test reset!"
 
-#: assets/js/dist/outerwhisper-form-builder.js:6717
-#: assets/js/dist/outerwhisper-form-builder.js:6726
+#: assets/js/dist/outerwhisper-form-builder.js:6728
+#: assets/js/dist/outerwhisper-form-builder.js:6737
 msgid "admin.toast.activate_step2_first"
 msgstr "Activate 'Step 2' in the field options first!"
 

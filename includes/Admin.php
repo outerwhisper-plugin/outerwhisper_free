@@ -377,15 +377,37 @@ class Admin {
         $form_helper = new FormHelper();
 
         foreach ($forms as $form) {
+			$displaySubTypeName = '';
             $version_data = $form_helper->get_current_form_version_data($form);
             $form_data = !empty($version_data['data']) ? json_decode($version_data['data'], true) : [];
             $language = $form_data['settings']['main']['language'] ?? 'all';
+			$displaySubType = $form_data['settings']['display']['displaySubType'] ?? '';
+			if (!empty($displaySubType)) {
+				if ($displaySubType === 'shortcode') {
+					$inContentAutoEnable = $form_data['settings']['display']['subTypeData']['shortcode']['autoEnabled'] ?? false;
+					$inContentPosition = $form_data['settings']['display']['subTypeData']['shortcode']['autoPosition'] ?? '';
 
-            $forms_data[] = [
-                'id'       => $form->getId(),
-                'title'    => $form->getName(),
-                'language' => $language,
-            ];
+					if ($inContentAutoEnable) {
+						switch ($inContentPosition) {
+							case 'top':
+								$displaySubType = 'pre-content';
+								break;
+							case 'bottom':
+								$displaySubType = 'post-content';
+								break;
+						}
+					}
+				}
+
+				$displaySubTypeName = $form_helper->get_form_type_name_mapping()[$displaySubType] ?? '';
+			}
+
+			$forms_data[] = [
+				'id'                 => $form->getId(),
+		        'title'              => $form->getName(),
+		        'language'           => $language,
+		        'displaySubTypeName' => $displaySubTypeName,
+			];
         }
 
         wp_send_json_success([
