@@ -12,8 +12,11 @@ class FormHelper {
 
 	protected ConfigHelper $configHelper;
 
+	protected LanguageHelper $languageHelper;
+
 	public function __construct() {
 		$this->configHelper = new ConfigHelper();
+		$this->languageHelper = new LanguageHelper();
 	}
 
     public function getVersionForUser() {
@@ -70,7 +73,13 @@ class FormHelper {
 			return false;
 		}
 
-		return true;
+		$currentLanguage = $this->languageHelper->get_current_language();
+		$formLanguage = $form_data['settings']['main']['language'] ?? 'all';
+		if ($formLanguage !== 'all' && $currentLanguage !== $formLanguage) {
+			return false;
+		}
+
+        return true;
 	}
 
     /**

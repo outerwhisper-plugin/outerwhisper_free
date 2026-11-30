@@ -142,6 +142,33 @@ class FormDataSanitizer
 			return $value;
 		}
 
+		if ('translations' === $rule) {
+			if (!is_array($value)) {
+				$this->report($path, 'Expected translations object/array', true);
+				return [];
+			}
+
+			$clean = [];
+			foreach ($value as $lang => $form_id) {
+				$lang_key = sanitize_key((string) $lang);
+
+				if ('' === $lang_key || !preg_match('/^[a-z0-9_-]{2,10}$/D', $lang_key)) {
+					$this->report($path . '.' . $lang, 'Invalid language code');
+					continue;
+				}
+
+				$form_id_int = absint($form_id);
+				if ($form_id_int <= 0) {
+					$this->report($path . '.' . $lang, 'Invalid form ID');
+					continue;
+				}
+
+				$clean[$lang_key] = $form_id_int;
+			}
+
+			return $clean;
+		}
+
 		if ('bool' === $rule) {
 			if (!is_bool($value)) {
 				$this->report($path, 'Expected boolean', true);
@@ -666,7 +693,7 @@ class FormDataSanitizer
 		$out = [];
 		$schemas = [
 			'settings'     => [
-				'main'     => ['title' => 'text', 'customClasses' => 'classes', 'honeypot' => 'bool'],
+				'main'     => ['title' => 'text', 'language' => 'text', 'translations' => 'translations', 'customClasses' => 'classes', 'honeypot' => 'bool'],
 				'styles' => [
 					'accentColor' => 'color',
 					'secondaryColor' => 'color',

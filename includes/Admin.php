@@ -5,8 +5,8 @@ namespace OuterWhisper;
 use OuterWhisper\Database\Form;
 use OuterWhisper\Database\FormFeedback;
 use OuterWhisper\Helper\ConfigHelper;
+use OuterWhisper\Helper\FormHelper;
 use OuterWhisper\Helper\StatisticService;
-use OuterWhisper\Helper\FeedbackStatsService;
 use OuterWhisper\Helper\FormFeedbackHelper;
 use OuterWhisper\Helper\IndexBuilder;
 use OuterWhisper\Page\About;
@@ -30,6 +30,7 @@ class Admin {
 		add_action('wp_ajax_outerwhisper_update_form_feedback_status', [$this, 'ajax_update_form_feedback_status']);
 		add_action('wp_ajax_outerwhisper_get_form_feedback_by_id', [$this, 'ajax_get_form_feedback_by_id']);
 		add_action('wp_ajax_outerwhisper_delete_feedback', [$this, 'ajax_delete_feedback']);
+		add_action('wp_ajax_outerwhisper_get_forms_for_translations', [$this, 'ajax_get_forms_for_translations']);
     }
 
     public function add_menu_page() {
@@ -350,12 +351,68 @@ class Admin {
         $id = absint(wp_unslash($_POST['id'] ?? 0));
         $feedback_db = new FormFeedback();
         if (!empty($id) && $feedback_db->delete_feedback($id)) {
-			FeedbackStatsService::clear_cache();
+			StatisticService::clear_statistic_cache();
 
             wp_send_json_success();
         } else {
             wp_send_json_error();
         }
+    }
+
+    public function ajax_get_forms_for_translations() {
+        check_ajax_referer('outerwhisper_admin_nonce', 'nonce');
+
+        if (!current_user_can('manage_options')) {
+            wp_send_json_error(esc_html__('Permission denied', 'outerwhisper'));
+        }
+
+        $form_db = new Form();
+        $forms = $form_db->get_forms([
+            'limit'   => 999,
+            'orderby' => 'outerwhisper_fd_name',
+            'order'   => 'ASC',
+        ]);
+
+        $forms_data = [];
+        $form_helper = new FormHelper();
+
+        foreach ($forms as $form) {
+			$displaySubTypeName = '';
+            $version_data = $form_helper->get_current_form_version_data($form);
+            $form_data = !empty($version_data['data']) ? json_decode($version_data['data'], true) : [];
+            $language = $form_data['settings']['main']['language'] ?? 'all';
+			$displaySubType = $form_data['settings']['display']['displaySubType'] ?? '';
+			if (!empty($displaySubType)) {
+				if ($displaySubType === 'shortcode') {
+					$inContentAutoEnable = $form_data['settings']['display']['subTypeData']['shortcode']['autoEnabled'] ?? false;
+					$inContentPosition = $form_data['settings']['display']['subTypeData']['shortcode']['autoPosition'] ?? '';
+
+					if ($inContentAutoEnable) {
+						switch ($inContentPosition) {
+							case 'top':
+								$displaySubType = 'pre-content';
+								break;
+							case 'bottom':
+								$displaySubType = 'post-content';
+								break;
+						}
+					}
+				}
+
+				$displaySubTypeName = $form_helper->get_form_type_name_mapping()[$displaySubType] ?? '';
+			}
+
+			$forms_data[] = [
+				'id'                 => $form->getId(),
+		        'title'              => $form->getName(),
+		        'language'           => $language,
+		        'displaySubTypeName' => $displaySubTypeName,
+			];
+        }
+
+        wp_send_json_success([
+            'forms' => $forms_data,
+        ]);
     }
 
     public function ajax_render_form_builder_templates() {

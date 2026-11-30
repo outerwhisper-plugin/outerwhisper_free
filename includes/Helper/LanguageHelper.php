@@ -13,6 +13,13 @@ class LanguageHelper {
 		return $currentLocale;
 	}
 
+	public function get_current_language(): string {
+		$wpLocale = get_locale();
+		$languageParts = explode('_', $wpLocale);
+
+		return $languageParts[0];
+	}
+
 	public function load_textdomain(): bool {
 		$domain = 'outerwhisper';
 		$path = OUTERWHISPER_PLUGIN_PATH . 'languages/';
