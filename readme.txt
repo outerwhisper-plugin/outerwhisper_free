@@ -2,9 +2,9 @@
 Contributors: outerwhisper
 Tags: feedback, feedback button, feedback widget, user feedback, surveys
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.5
+Stable tag: 1.0.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -314,6 +314,10 @@ OuterWhisper includes translations for:
 * German
 
 == Changelog ==
+
+= 1.0.6 =
+
+* Tested up to WordPress 7.2
 
 = 1.0.5 =
 
